@@ -393,7 +393,7 @@ mostly the Crucible ML packages and the NSAI platform services.
 |----------|-------------:|------:|
 | [AI Agents](#category-nshkr-ai-agents) | 14 | 235 |
 | [AI SDKs](#category-nshkr-ai-sdk) | 21 | 138 |
-| [AI Infrastructure](#category-nshkr-ai-infra) | 27 | 91 |
+| [AI Infrastructure](#category-nshkr-ai-infra) | 27 | 90 |
 | [Research](#category-nshkr-research) | 11 | 2 |
 | [Medical & Clinical Systems](#category-nshkr-medical) | 4 | 1 |
 | [ML & Learning](#category-nshkr-ml) | 2 | 1 |
@@ -402,7 +402,7 @@ mostly the Crucible ML packages and the NSAI platform services.
 | [Schema](#category-nshkr-schema) | 3 | 31 |
 | [Testing](#category-nshkr-testing) | 4 | 30 |
 | [Observability](#category-nshkr-observability) | 3 | 16 |
-| [Developer Tools](#category-nshkr-devtools) | 19 | 40 |
+| [Developer Tools](#category-nshkr-devtools) | 19 | 41 |
 | [OTP](#category-nshkr-otp) | 5 | 23 |
 | [Data](#category-nshkr-data) | 2 | 4 |
 | [User Interface](#category-nshkr-ui) | 1 | 4 |
@@ -488,13 +488,13 @@ mostly the Crucible ML packages and the NSAI platform services.
 | [gepa_framework](https://github.com/nshkrdotcom/gepa_framework) | 1 | Reusable GEPA optimizer framework for typed candidate generation, evaluation,... |
 | [ground_plane](https://github.com/nshkrdotcom/ground_plane) | 1 | Shared lower infrastructure monorepo for the nshkr platform core: contracts, ... |
 | [inference](https://github.com/nshkrdotcom/inference) | 1 | Reusable Elixir semantic inference contracts, adapters, trace metadata, and c... |
-| [nshkr](https://github.com/nshkrdotcom/nshkr) | 1 | NSHKR is the production Elixir/OTP composition and release workspace for a go... |
 | [skill_ex](https://github.com/nshkrdotcom/skill_ex) | 1 | Claude Skill Aggregator |
 | [trinity_framework](https://github.com/nshkrdotcom/trinity_framework) | 1 | Reusable TRINITY router and coordination framework for deterministic agent ro... |
 | [app_kit](https://github.com/nshkrdotcom/app_kit) |  | Shared app-facing surface monorepo for the nshkr platform core: composition, ... |
 | [autonomic](https://github.com/nshkrdotcom/autonomic) |  | A production-oriented BEAM/OTP autonomy kernel for running an untrusted codin... |
 | [chassis](https://github.com/nshkrdotcom/chassis) |  | Spatial & deployment plane for NSHKR: standalone manager beside the stack tha... |
 | [gepa_buildout](https://github.com/nshkrdotcom/gepa_buildout) |  | Deterministic GEPA buildout examples and domain task fixtures for framework v... |
+| [nshkr](https://github.com/nshkrdotcom/nshkr) |  | NSHKR is the production Elixir/OTP composition and release workspace for a go... |
 | [outer_brain](https://github.com/nshkrdotcom/outer_brain) |  | Semantic runtime above Citadel for raw language intake, context assembly, mod... |
 | [plexus](https://github.com/nshkrdotcom/plexus) |  | High-concurrency Elixir actor runtime for large-scale semantic graphs, search... |
 | [portfolio_index](https://github.com/nshkrdotcom/portfolio_index) |  | Production adapters and pipelines for PortfolioCore. Vector stores (pgvector,... |
@@ -592,9 +592,9 @@ mostly the Crucible ML packages and the NSAI platform services.
 | [dexterity](https://github.com/nshkrdotcom/dexterity) | 6 | Code Intelligence: Token-budgeted codebase context for Elixir agents. Solves ... |
 | [elixir_scope](https://github.com/nshkrdotcom/elixir_scope) | 5 | Static semantic analysis for Elixir and the BEAM, combining source code, comp... |
 | [elixir_dashboard](https://github.com/nshkrdotcom/elixir_dashboard) | 3 | A Phoenix LiveView performance monitoring dashboard for tracking slow endpoin... |
+| [beam_audit](https://github.com/nshkrdotcom/beam_audit) | 2 | Reproducible first-party security auditing for Elixir and BEAM repositories. ... |
 | [prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | 2 | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt execut... |
 | [atlas_once](https://github.com/nshkrdotcom/atlas_once) | 1 | Atlas Once is a filesystem-first personal memory system and Unix-native conte... |
-| [beam_audit](https://github.com/nshkrdotcom/beam_audit) | 1 | Reproducible first-party security auditing for Elixir and BEAM repositories. ... |
 | [blitz](https://github.com/nshkrdotcom/blitz) | 1 | Small parallel command runner for Elixir and Mix workspaces that executes iso... |
 | [elixir_agent_debug](https://github.com/nshkrdotcom/elixir_agent_debug) | 1 | Evidence-first Elixir & OTP debugging layer for Claude Code CLI and Codex CLI. |
 | [elixir_tracer](https://github.com/nshkrdotcom/elixir_tracer) | 1 | Local-first observability for Elixir with New Relic API parity |
