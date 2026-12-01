@@ -6,7 +6,6 @@ I build Elixir libraries for developer tools, AI services, and real-time audio, 
 
 | Repository | Package | Stars | What it does |
 |---|---|---:|---|
-| [sinter](https://github.com/nshkrdotcom/sinter) | [Hex](https://hex.pm/packages/sinter) | 11 | Define, infer, and validate schemas in Elixir. |
 | [weld](https://github.com/nshkrdotcom/weld) | [Hex](https://hex.pm/packages/weld) | 1 | Build and publish Hex packages from Elixir monorepos. |
 
 ## Research
@@ -540,7 +539,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 13 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
-| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 | Featured | Unified schema definition, validation, and JSON generation for Elixir |
+| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 |  | Unified schema definition, validation, and JSON generation for Elixir |
 | [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 7 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
 | [North-Shore-AI/batch_ir](https://github.com/North-Shore-AI/batch_ir) | 0 | Experimental | Batch IR for standardized data interchange across training and inference backends. Covers text/token/chat/instruct batch types with encoding, validation, and portable schemas. |
 
