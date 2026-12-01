@@ -2,10 +2,11 @@ name: Notify Site Sync
 
 on:
   push:
-    branches: ["master"]
+    branches: ["main"]
     paths:
       - "README"
       - "README.*"
+      - "config/portfolio.json"
       - "assets/**"
       - "logo/**"
       - "logos/**"
@@ -48,6 +49,7 @@ jobs:
           filtered=()
           for path in "${changed_paths[@]}"; do
             if [[ "$path" =~ ^README($|\.) ]] || \
+               [[ "$path" == "config/portfolio.json" ]] || \
                [[ "$path" =~ ^assets/ ]] || \
                [[ "$path" =~ ^logo/ ]] || \
                [[ "$path" =~ ^logos/ ]] || \
@@ -89,10 +91,12 @@ jobs:
         if: env.SITE_SYNC_TOKEN == '' && steps.changes.outputs.paths != ''
         run: |
           echo "NSHKR_SITE_SYNC_TOKEN is not configured."
-          echo "nshkrdotcom.github.io will still detect these README/logo changes on its scheduled source-change scan."
+          echo "nshkrdotcom.github.io will refresh metadata and source assets on its schedules."
 
       - name: Log changed paths
         if: steps.changes.outputs.paths != ''
+        env:
+          CHANGED_PATHS: ${{ steps.changes.outputs.paths }}
         run: |
           echo "Relevant source changes detected in ${{ github.repository }}@${{ github.sha }}"
-          echo '${{ steps.changes.outputs.paths }}'
+          printf '%s\n' "$CHANGED_PATHS"

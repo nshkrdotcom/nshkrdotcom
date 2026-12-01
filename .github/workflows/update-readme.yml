@@ -3,7 +3,19 @@ name: Update README
 on:
   schedule:
     - cron: '0 */12 * * *'
+  push:
+    branches: [main]
+    paths:
+      - config/portfolio.json
+      - templates/README.template.md
+      - scripts/build_readme.sh
+      - tests/test_portfolio_readme.sh
+      - .github/workflows/update-readme.yml
   workflow_dispatch:
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -15,11 +27,10 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
-      - name: Validate category config and script
+      - name: Validate portfolio generation
         run: |
-          jq -e '.categories | type == "array" and length > 0' config/nshkr_categories.json > /dev/null
-          bash -n scripts/lib/nshkr_categories.sh
           bash -n scripts/build_readme.sh
+          ./tests/test_portfolio_readme.sh
       - name: Build README
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
