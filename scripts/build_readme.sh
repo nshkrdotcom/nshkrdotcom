@@ -68,7 +68,7 @@ if [[ -n "$featured_rows" ]]; then
 fi
 tier_sections=$(jq -r '
     .repos | map(select(.tier != null)) | group_by(.tier) | .[] |
-    "### Tier \(.[0].tier) — \(["Recently maintained", "Regular projects", "In production"][.[0].tier - 1])\n\n" +
+    "### Tier \(.[0].tier) — \(["Recently maintained", "Regular projects", "Other projects"][.[0].tier - 1])\n\n" +
     (sort_by(-.stargazers_count, .id) | map("[\(.name)](\(.html_url))") | join(" · "))
 ' <<< "$portfolio")
 template=$(cat "$PROJECT_DIR/templates/README.template.md")

@@ -11,7 +11,7 @@ The atlas requires no manifest entry. Its categories come from the first
 `nshkr-*` category topic in lexical order. Repositories without a category
 appear under Other Projects. An `experimental` topic, an Elixir language
 classification, or North Shore AI ownership supplies the default Experimental
-status. The manifest’s `tiers` map assigns reviewed repos by lowercase owner/name. Tier 1 is recently maintained, Tier 2 is regular, and Tier 3 is in production use. A tier assignment overrides the Experimental default. Featured is independent.
+status. The manifest’s `tiers` map assigns reviewed repos by lowercase owner/name. Tier 1 is recently maintained, Tier 2 is regular, and Tier 3 is the lowest non-experimental tier. A tier assignment overrides the Experimental default. Featured is independent.
 
 Use `portfolio.json` for Featured. Each entry gives `repo`, `hex`, `summary`,
 and an `evidence` object with `result`, `check`, `checked_at`, and `expires_at`.
