@@ -4,6 +4,10 @@ I build Elixir libraries for developer tools, AI services, and real-time audio, 
 
 {{FEATURED_SECTION}}
 
+## Project tiers
+
+{{TIERS}}
+
 ## Research
 
 I publish methods, controls, artifacts, and negative results alongside the code.

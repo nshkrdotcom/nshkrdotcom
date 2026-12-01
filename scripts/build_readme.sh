@@ -23,9 +23,9 @@ portfolio=$(jq -ec --slurpfile portfolio "$PORTFOLIO_FILE" --arg archive "$NSHKR
         ((.topics // []) | index($archive) | not) and
         (.fork == false or (.full_name | ascii_downcase) == "nshkrdotcom/jido_integration")) |
         (.full_name | ascii_downcase) as $id |
-        . + {id: $id, description: ($policy.descriptions[$id] // .description), category: (
+        . + {id: $id, tier: $policy.tiers[$id], description: ($policy.descriptions[$id] // .description), category: (
             [.topics[]? | select(startswith("nshkr-") and . != $archive)] | sort | first // $other
-        ), experimental: ((($policy.regular // []) | index($id) | not) and (((.topics // []) | index("experimental")) != null or
+        ), experimental: ($policy.tiers[$id] == null and (($policy.regular // []) | index($id) | not) and (((.topics // []) | index("experimental")) != null or
             .language == "Elixir" or (.full_name | ascii_downcase | startswith("north-shore-ai/"))))}) as $repos |
     {
         featured: [
@@ -56,7 +56,7 @@ for category in "${categories[@]}"; do
         [.featured[].id] as $featured |
         [.repos[] | select(.category == $category)] | sort_by(-.stargazers_count, .id) | .[] |
         .id as $id |
-        "| [\(.full_name)](\(.html_url)) | \(.stargazers_count) | \(if $featured | index($id) then "Featured" elif .experimental then "Experimental" else "" end) | \((.description // "") | gsub("[\r\n|]"; " ")) |"
+        "| [\(.full_name)](\(.html_url)) | \(.stargazers_count) | \(if $featured | index($id) then "Featured" elif .tier then "Tier \(.tier)" elif .experimental then "Experimental" else "" end) | \((.description // "") | gsub("[\r\n|]"; " ")) |"
     ' <<< "$portfolio")
     index+="| [$name](#category-$category) | $count |"$'\n'
     printf -v atlas '%s<a id="category-%s"></a>\n\n### %s\n\n| Repository | Stars | Status | Description |\n|---|---:|---|---|\n%s\n\n' "$atlas" "$category" "$name" "$rows"
@@ -66,8 +66,14 @@ featured_section=""
 if [[ -n "$featured_rows" ]]; then
     printf -v featured_section '## Featured projects\n\n| Repository | Package | Stars | What it does |\n|---|---|---:|---|\n%s' "$featured_rows"
 fi
+tier_sections=$(jq -r '
+    .repos | map(select(.tier != null)) | group_by(.tier) | .[] |
+    "### Tier \(.[0].tier) — \(["Recently maintained", "Regular projects", "In production"][.[0].tier - 1])\n\n" +
+    (sort_by(-.stargazers_count, .id) | map("[\(.name)](\(.html_url))") | join(" · "))
+' <<< "$portfolio")
 template=$(cat "$PROJECT_DIR/templates/README.template.md")
 output="${template//\{\{FEATURED_SECTION\}\}/${featured_section//&/\\&}}"
+output="${output//\{\{TIERS\}\}/${tier_sections//&/\\&}}"
 output="${output//\{\{CATEGORY_OVERVIEW\}\}/${index//&/\&}}"
 output="${output//\{\{ATLAS\}\}/${atlas//&/\&}}"
 
