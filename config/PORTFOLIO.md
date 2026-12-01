@@ -11,7 +11,8 @@ The atlas requires no manifest entry. Its categories come from the first
 `nshkr-*` category topic in lexical order. Repositories without a category
 appear under Other Projects. An `experimental` topic, an Elixir language
 classification, or North Shore AI ownership supplies the default Experimental
-status.
+status. The manifest’s `regular` list overrides that default for reviewed
+repositories. A regular repo can stay outside Featured.
 
 Use `portfolio.json` for Featured. Each entry gives `repo`, `hex`, `summary`,
 and an `evidence` object with `result`, `check`, `checked_at`, and `expires_at`.

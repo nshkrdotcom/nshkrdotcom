@@ -6,6 +6,7 @@ I build Elixir libraries for developer tools, AI services, and real-time audio, 
 
 | Repository | Package | Stars | What it does |
 |---|---|---:|---|
+| [sinter](https://github.com/nshkrdotcom/sinter) | [Hex](https://hex.pm/packages/sinter) | 11 | Define, infer, and validate schemas in Elixir. |
 | [weld](https://github.com/nshkrdotcom/weld) | [Hex](https://hex.pm/packages/weld) | 1 | Build and publish Hex packages from Elixir monorepos. |
 
 ## Research
@@ -18,8 +19,6 @@ I publish methods, controls, artifacts, and negative results alongside the code.
 
 ## Experimental
 
-The [governed-execution experiment](https://nshkr.com/#systems) includes [NSHKR](https://github.com/nshkrdotcom/nshkr), [Citadel](https://github.com/nshkrdotcom/citadel), and [Jido integration](https://github.com/agentjido/jido_integration). The broader catalog includes Elixir prototypes and [North Shore AI](https://github.com/North-Shore-AI) experiments.
-
 <details>
 <summary>Governed execution architecture and project guide</summary>
 
@@ -27,7 +26,7 @@ The [governed-execution experiment](https://nshkr.com/#systems) includes [NSHKR]
 
 The systems portfolio is NSHKR's BEAM-native execution stack: Elixir and OTP services with explicit ownership boundaries. The research and systems programs are distinct, but share one operating principle: important claims should resolve to inspectable evidence.
 
-**[nshkr](https://github.com/nshkrdotcom/nshkr) is the experimental composition workspace:** the composition and release workspace that assembles the owner services into reproducible monolith and distributed deployments. Its `Nshkr.Runtime` application starts those services, binds their dependencies, and decides how the production system boots and runs as one platform.
+**[nshkr](https://github.com/nshkrdotcom/nshkr) is the experimental composition workspace:** the composition and release workspace that assembles the owner services into reproducible monolith and distributed deployments. Its `Nshkr.Runtime` application starts those services, binds their dependencies, and decides how the assembled system boots and runs as one platform.
 
 Enterprise AI is moving from suggestion to action. The first wave helped people draft and search. The next changes records, invokes tools, and coordinates durable workflows.
 
@@ -407,10 +406,10 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 39 | Experimental | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
-| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 | Experimental | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
-| [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 27 | Experimental | OpenAI Codex SDK written in Elixir |
-| [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 | Experimental | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
+| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 39 |  | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
+| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 |  | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
+| [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 27 |  | OpenAI Codex SDK written in Elixir |
+| [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 |  | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
 | [nshkrdotcom/ollixir](https://github.com/nshkrdotcom/ollixir) | 5 | Experimental | Ollixir provides a first-class Elixir client with feature parity to the official ollama-python library. Ollixir runs large language models locally or on your infrastructure via Ollama. |
 | [nshkrdotcom/typesafe_sdk](https://github.com/nshkrdotcom/typesafe_sdk) | 5 | Experimental | An idiomatic, type-safe Elixir port of the official TypeScript AI SDK (ai / ai-sdk) providing unified LLM integrations, streaming text and structured outputs, tool calling, and agentic workflows. Jev is their current flagship model and is the first System One model. |
 | [nshkrdotcom/altar_ai](https://github.com/nshkrdotcom/altar_ai) | 4 | Experimental | Protocol-based AI adapter foundation for Elixir - unified abstractions for gemini_ex, claude_agent_sdk, codex_sdk with automatic fallback, capability detection, and telemetry |
@@ -439,8 +438,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 |---|---:|---|---|
 | [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 33 | Experimental | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
 | [nshkrdotcom/rag_ex](https://github.com/nshkrdotcom/rag_ex) | 13 | Experimental | Elixir RAG library with multi-LLM routing (Gemini, Claude, OpenAI, Ollama), GraphRAG, knowledge graphs, modular retrievers/rerankers, composable pipelines, pgvector integration, advanced chunking, and tool-using agents. Fork of bitcrowd/rag. |
-| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 11 | Experimental | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
-| [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 | Experimental | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe modules with introspected typespecs and docs. Deterministic git-friendly output, strict CI mode, streaming, and custom helpers. Runtime via Snakepit. |
+| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 11 |  | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
+| [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 |  | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe modules with introspected typespecs and docs. Deterministic git-friendly output, strict CI mode, streaming, and custom helpers. Runtime via Snakepit. |
 | [nshkrdotcom/gepa_ex](https://github.com/nshkrdotcom/gepa_ex) | 6 | Experimental | Elixir implementation of GEPA: LLM-driven evolutionary optimization using Pareto-efficient search for text-based systems. Features OpenAI/Gemini integration, BEAM concurrency, OTP supervision, 218 tests with 75% coverage. |
 | [North-Shore-AI/tinkex_cookbook](https://github.com/North-Shore-AI/tinkex_cookbook) | 3 | Experimental | Elixir port of tinker-cookbook: training and evaluation recipes for the Tinker ML platform. |
 | [nshkrdotcom/command](https://github.com/nshkrdotcom/command) | 3 | Experimental | Core Elixir library for AI agent orchestration - unified workbench for running, tracking, and orchestrating multi-provider LLM agents with sessions, workflows, RAG indexes, tool approvals, and cost tracking |
@@ -467,7 +466,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/autonomic](https://github.com/nshkrdotcom/autonomic) | 0 | Experimental | A production-oriented BEAM/OTP autonomy kernel for running an untrusted coding worker inside a disposable Linux execution domain while keeping durable authority, policy, effects, verification, recovery, and audit state in a trusted control plane. |
 | [nshkrdotcom/chassis](https://github.com/nshkrdotcom/chassis) | 0 | Experimental | Spatial {{ATLAS}} deployment plane for NSHKR: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
 | [nshkrdotcom/gepa_buildout](https://github.com/nshkrdotcom/gepa_buildout) | 0 | Experimental | Deterministic GEPA buildout examples and domain task fixtures for framework validation, redacted projections, evaluation traces, and local-first AI infrastructure. |
-| [nshkrdotcom/nshkr](https://github.com/nshkrdotcom/nshkr) | 0 | Experimental | NSHKR is the production Elixir/OTP composition and release workspace for a governed AI operations platform, wiring durable workflows, cognitive context, provider accounts, policy decisions, execution runtimes, cluster reconciliation, Synapse, and Extravaganza into reproducible monolith and distributed deployments. |
+| [nshkrdotcom/nshkr](https://github.com/nshkrdotcom/nshkr) | 0 | Experimental | Experimental Elixir/OTP workspace for governed AI execution. |
 | [nshkrdotcom/outer_brain](https://github.com/nshkrdotcom/outer_brain) | 0 | Experimental | Semantic runtime above Citadel for raw language intake, context assembly, model orchestration, semantic journaling, reply publication, and restart-safe intent synthesis into structured policy decisions across the stack. |
 | [nshkrdotcom/plexus](https://github.com/nshkrdotcom/plexus) | 0 | Experimental | High-concurrency Elixir actor runtime for large-scale semantic graphs, search swarms, and batched model evaluation. |
 | [nshkrdotcom/portfolio_index](https://github.com/nshkrdotcom/portfolio_index) | 0 | Experimental | Production adapters and pipelines for PortfolioCore. Vector stores (pgvector, Qdrant), graph stores (Neo4j), embedders (OpenAI), Broadway pipelines, advanced RAG (Self-RAG, CRAG, GraphRAG, Agentic), multi-graph federation, and observability. |
@@ -501,7 +500,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/med_ex](https://github.com/nshkrdotcom/med_ex) | 1 | Experimental | MedEx: The Elixir foundation for real-time medical systems. Combining a pure functional clinical core, fault-tolerant OTP, WebRTC/Opus, synchronized biosignals, auditable device control, and Phoenix LiveView to power the next generation of connected healthcare. |
+| [nshkrdotcom/med_ex](https://github.com/nshkrdotcom/med_ex) | 1 |  | MedEx: The Elixir foundation for real-time medical systems. Combining a pure functional clinical core, fault-tolerant OTP, WebRTC/Opus, synchronized biosignals, auditable device control, and Phoenix LiveView to power the next generation of connected healthcare. |
 | [nshkrdotcom/med_fabric](https://github.com/nshkrdotcom/med_fabric) | 0 | Experimental | MedFabric: The open-source, Elixir-native framework for the next generation of connected medical devices and real-time healthcare. Unifying WebRTC/Opus, Phoenix LiveView, clinical signals, device telemetry, AI, and FHIR through a pure functional core and fault-tolerant OTP runtime. |
 | [nshkrdotcom/medlum](https://github.com/nshkrdotcom/medlum) | 0 | Experimental | Traceable medical AI reporting {{ATLAS}} clinical document analytics platform built with Elixir, Phoenix LiveView 1.1, Ecto/PostgreSQL, and Oban. Features multi-backend Docling PDF ingestion (local CPU/GPU {{ATLAS}} cloud), Gemini structured clinical summaries with citation provenance {{ATLAS}} confidence scoring, RBAC, and passwordless magic-link auth. |
 | [nshkrdotcom/medlum_lab](https://github.com/nshkrdotcom/medlum_lab) | 0 | Experimental | Edge-deployed medical AI {{ATLAS}} clinical verification lab: Elixir libraries for local medical LLMs (MedlumLlm, BioClinicalBERT, NER, SNOMED/ICD-10/RxNorm/LOINC ontologies via Ollama), 5-agent hallucination verification, synthetic EHR data (Synthea, SDV, DoppelGANger), and FHIR/OMOP/MONAI pipelines. |
@@ -541,7 +540,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 13 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
-| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 | Experimental | Unified schema definition, validation, and JSON generation for Elixir |
+| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 | Featured | Unified schema definition, validation, and JSON generation for Elixir |
 | [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 7 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
 | [North-Shore-AI/batch_ir](https://github.com/North-Shore-AI/batch_ir) | 0 | Experimental | Batch IR for standardized data interchange across training and inference backends. Covers text/token/chat/instruct batch types with encoding, validation, and portable schemas. |
 

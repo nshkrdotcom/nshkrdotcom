@@ -6,7 +6,7 @@ scratch="$(mktemp -d)"
 trap 'rm -rf "$scratch"' EXIT
 mkdir "$scratch/bin"
 cat > "$scratch/policy.json" <<'JSON'
-{"featured":[{"repo":"nshkrdotcom/claude_agent_sdk","hex":"claude_agent_sdk","summary":"Demo","evidence":{"result":"pass","check":"Fixture","checked_at":"1999-01-01T00:00:00Z","expires_at":"2099-01-01T00:00:00Z"}},{"repo":"nshkrdotcom/experimental_demo","hex":"experimental_demo","summary":"Expired","evidence":{"result":"pass","check":"Fixture","checked_at":"1999-01-01T00:00:00Z","expires_at":"2000-01-01T00:00:00Z"}}]}
+{"regular":["nshkrdotcom/experimental_demo"],"featured":[{"repo":"nshkrdotcom/claude_agent_sdk","hex":"claude_agent_sdk","summary":"Demo","evidence":{"result":"pass","check":"Fixture","checked_at":"1999-01-01T00:00:00Z","expires_at":"2099-01-01T00:00:00Z"}},{"repo":"nshkrdotcom/experimental_demo","hex":"experimental_demo","summary":"Expired","evidence":{"result":"pass","check":"Fixture","checked_at":"1999-01-01T00:00:00Z","expires_at":"2000-01-01T00:00:00Z"}}]}
 JSON
 
 cat > "$scratch/bin/gh" <<'MOCK'
@@ -15,7 +15,7 @@ set -euo pipefail
 case "$*" in
     *users/nshkrdotcom/repos*)
         printf '%s\n' \
-            '[{"full_name":"nshkrdotcom/experimental_demo","name":"experimental_demo","html_url":"https://github.com/nshkrdotcom/experimental_demo","private":false,"archived":false,"fork":false,"language":"Python","stargazers_count":999,"topics":["nshkr-ai-infra"]}]' \
+            '[{"full_name":"nshkrdotcom/experimental_demo","name":"experimental_demo","html_url":"https://github.com/nshkrdotcom/experimental_demo","private":false,"archived":false,"fork":false,"language":"Elixir","stargazers_count":999,"topics":["nshkr-ai-infra","experimental"]}]' \
             '[{"full_name":"nshkrdotcom/claude_agent_sdk","name":"claude_agent_sdk","html_url":"https://github.com/nshkrdotcom/claude_agent_sdk","private":false,"archived":false,"fork":false,"language":"Elixir","stargazers_count":39,"topics":["nshkr-ai-sdk"]}]'
         ;;
     *orgs/North-Shore-AI/repos*)
@@ -37,6 +37,7 @@ atlas = readme.split("<!-- ATLAS START -->", 1)[1]
 assert "claude_agent_sdk" in featured and "39" in featured
 assert "experimental_demo" not in featured
 assert "experimental_demo" in atlas and "org_demo" in atlas
+assert "| 999 |  |" in atlas
 assert "claude_agent_sdk" in atlas and "Other Projects" in atlas
 assert "{{" not in readme
 PY

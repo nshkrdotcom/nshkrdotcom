@@ -14,8 +14,6 @@ I publish methods, controls, artifacts, and negative results alongside the code.
 
 ## Experimental
 
-The [governed-execution experiment](https://nshkr.com/#systems) includes [NSHKR](https://github.com/nshkrdotcom/nshkr), [Citadel](https://github.com/nshkrdotcom/citadel), and [Jido integration](https://github.com/agentjido/jido_integration). The broader catalog includes Elixir prototypes and [North Shore AI](https://github.com/North-Shore-AI) experiments.
-
 <details>
 <summary>Governed execution architecture and project guide</summary>
 
@@ -23,7 +21,7 @@ The [governed-execution experiment](https://nshkr.com/#systems) includes [NSHKR]
 
 The systems portfolio is NSHKR's BEAM-native execution stack: Elixir and OTP services with explicit ownership boundaries. The research and systems programs are distinct, but share one operating principle: important claims should resolve to inspectable evidence.
 
-**[nshkr](https://github.com/nshkrdotcom/nshkr) is the experimental composition workspace:** the composition and release workspace that assembles the owner services into reproducible monolith and distributed deployments. Its `Nshkr.Runtime` application starts those services, binds their dependencies, and decides how the production system boots and runs as one platform.
+**[nshkr](https://github.com/nshkrdotcom/nshkr) is the experimental composition workspace:** the composition and release workspace that assembles the owner services into reproducible monolith and distributed deployments. Its `Nshkr.Runtime` application starts those services, binds their dependencies, and decides how the assembled system boots and runs as one platform.
 
 Enterprise AI is moving from suggestion to action. The first wave helped people draft and search. The next changes records, invokes tools, and coordinates durable workflows.
 

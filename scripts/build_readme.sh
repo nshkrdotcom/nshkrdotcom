@@ -22,10 +22,11 @@ portfolio=$(jq -ec --slurpfile portfolio "$PORTFOLIO_FILE" --arg archive "$NSHKR
     map(select(.private == false and .archived == false and .disabled != true and
         ((.topics // []) | index($archive) | not) and
         (.fork == false or (.full_name | ascii_downcase) == "nshkrdotcom/jido_integration")) |
-        . + {id: (.full_name | ascii_downcase), category: (
+        (.full_name | ascii_downcase) as $id |
+        . + {id: $id, description: ($policy.descriptions[$id] // .description), category: (
             [.topics[]? | select(startswith("nshkr-") and . != $archive)] | sort | first // $other
-        ), experimental: (((.topics // []) | index("experimental")) != null or
-            .language == "Elixir" or (.full_name | ascii_downcase | startswith("north-shore-ai/")))}) as $repos |
+        ), experimental: ((($policy.regular // []) | index($id) | not) and (((.topics // []) | index("experimental")) != null or
+            .language == "Elixir" or (.full_name | ascii_downcase | startswith("north-shore-ai/"))))}) as $repos |
     {
         featured: [
             $policy.featured[] | select(.evidence.result == "pass" and
