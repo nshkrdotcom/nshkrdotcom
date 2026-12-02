@@ -72,10 +72,10 @@ tier_sections=$(jq -r '
     (sort_by(-.stargazers_count, .id) | map("[\(.name)](\(.html_url))") | join(" · "))
 ' <<< "$portfolio")
 template=$(cat "$PROJECT_DIR/templates/README.template.md")
-output="${template//\{\{FEATURED_SECTION\}\}/${featured_section//&/\\&}}"
-output="${output//\{\{TIERS\}\}/${tier_sections//&/\\&}}"
-output="${output//\{\{CATEGORY_OVERVIEW\}\}/${index//&/\&}}"
-output="${output//\{\{ATLAS\}\}/${atlas//&/\&}}"
+output="${template//\{\{FEATURED_SECTION\}\}/"$featured_section"}"
+output="${output//\{\{TIERS\}\}/"$tier_sections"}"
+output="${output//\{\{CATEGORY_OVERVIEW\}\}/"$index"}"
+output="${output//\{\{ATLAS\}\}/"$atlas"}"
 
 expected=$(jq -r --arg archive "$NSHKR_ARCHIVE_SLUG" '
     .[] | select(.private == false and .archived == false and .disabled != true) |

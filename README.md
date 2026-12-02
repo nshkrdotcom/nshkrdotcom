@@ -401,7 +401,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 32 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
 | [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 21 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
 | [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 19 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
-| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 9 | Experimental | The Agent {{ATLAS}} Tool Arbitration Protocol |
+| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 9 | Experimental | The Agent & Tool Arbitration Protocol |
 | [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 9 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
 | [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 9 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
 | [nshkrdotcom/jido_hive](https://github.com/nshkrdotcom/jido_hive) | 2 | Experimental | Phoenix coordination server and embeddable Elixir client for augmented human-AI telepathy. Transforms multiplayer terminal chat into live, room-scoped structured context graphs and actionable consensus workflows. |
@@ -475,7 +475,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [North-Shore-AI/tinkerer](https://github.com/North-Shore-AI/tinkerer) | 0 | Experimental | Chiral Narrative Synthesis workspace for Thinker/Tinker LoRA pipelines, semantic fact-checking, telemetry, and reviewer-ready CNS docs. |
 | [nshkrdotcom/app_kit](https://github.com/nshkrdotcom/app_kit) | 0 | Experimental | Shared app-facing surface monorepo for the nshkr platform core: composition, wiring, host-facing surfaces, default bridges across outer_brain, Citadel, jido_integration, and read-model publication, with a stable entrypoint for product applications that should not stitch the lower stack manually. |
 | [nshkrdotcom/autonomic](https://github.com/nshkrdotcom/autonomic) | 0 | Experimental | A production-oriented BEAM/OTP autonomy kernel for running an untrusted coding worker inside a disposable Linux execution domain while keeping durable authority, policy, effects, verification, recovery, and audit state in a trusted control plane. |
-| [nshkrdotcom/chassis](https://github.com/nshkrdotcom/chassis) | 0 | Experimental | Spatial {{ATLAS}} deployment plane for NSHKR: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
+| [nshkrdotcom/chassis](https://github.com/nshkrdotcom/chassis) | 0 | Experimental | Spatial & deployment plane for NSHKR: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
 | [nshkrdotcom/gepa_buildout](https://github.com/nshkrdotcom/gepa_buildout) | 0 | Experimental | Deterministic GEPA buildout examples and domain task fixtures for framework validation, redacted projections, evaluation traces, and local-first AI infrastructure. |
 | [nshkrdotcom/nshkr](https://github.com/nshkrdotcom/nshkr) | 0 | Experimental | Experimental Elixir/OTP workspace for governed AI execution. |
 | [nshkrdotcom/outer_brain](https://github.com/nshkrdotcom/outer_brain) | 0 | Experimental | Semantic runtime above Citadel for raw language intake, context assembly, model orchestration, semantic journaling, reply publication, and restart-safe intent synthesis into structured policy decisions across the stack. |
@@ -507,18 +507,18 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 <a id="category-nshkr-medical"></a>
 
-### Medical {{ATLAS}} Clinical Systems
+### Medical & Clinical Systems
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/med_ex](https://github.com/nshkrdotcom/med_ex) | 1 | Tier 1 | MedEx: The Elixir foundation for real-time medical systems. Combining a pure functional clinical core, fault-tolerant OTP, WebRTC/Opus, synchronized biosignals, auditable device control, and Phoenix LiveView to power the next generation of connected healthcare. |
 | [nshkrdotcom/med_fabric](https://github.com/nshkrdotcom/med_fabric) | 0 | Tier 2 | MedFabric: The open-source, Elixir-native framework for the next generation of connected medical devices and real-time healthcare. Unifying WebRTC/Opus, Phoenix LiveView, clinical signals, device telemetry, AI, and FHIR through a pure functional core and fault-tolerant OTP runtime. |
-| [nshkrdotcom/medlum](https://github.com/nshkrdotcom/medlum) | 0 | Experimental | Traceable medical AI reporting {{ATLAS}} clinical document analytics platform built with Elixir, Phoenix LiveView 1.1, Ecto/PostgreSQL, and Oban. Features multi-backend Docling PDF ingestion (local CPU/GPU {{ATLAS}} cloud), Gemini structured clinical summaries with citation provenance {{ATLAS}} confidence scoring, RBAC, and passwordless magic-link auth. |
-| [nshkrdotcom/medlum_lab](https://github.com/nshkrdotcom/medlum_lab) | 0 | Experimental | Edge-deployed medical AI {{ATLAS}} clinical verification lab: Elixir libraries for local medical LLMs (MedlumLlm, BioClinicalBERT, NER, SNOMED/ICD-10/RxNorm/LOINC ontologies via Ollama), 5-agent hallucination verification, synthetic EHR data (Synthea, SDV, DoppelGANger), and FHIR/OMOP/MONAI pipelines. |
+| [nshkrdotcom/medlum](https://github.com/nshkrdotcom/medlum) | 0 | Experimental | Traceable medical AI reporting & clinical document analytics platform built with Elixir, Phoenix LiveView 1.1, Ecto/PostgreSQL, and Oban. Features multi-backend Docling PDF ingestion (local CPU/GPU & cloud), Gemini structured clinical summaries with citation provenance & confidence scoring, RBAC, and passwordless magic-link auth. |
+| [nshkrdotcom/medlum_lab](https://github.com/nshkrdotcom/medlum_lab) | 0 | Experimental | Edge-deployed medical AI & clinical verification lab: Elixir libraries for local medical LLMs (MedlumLlm, BioClinicalBERT, NER, SNOMED/ICD-10/RxNorm/LOINC ontologies via Ollama), 5-agent hallucination verification, synthetic EHR data (Synthea, SDV, DoppelGANger), and FHIR/OMOP/MONAI pipelines. |
 
 <a id="category-nshkr-ml"></a>
 
-### ML {{ATLAS}} Learning
+### ML & Learning
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
@@ -561,7 +561,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 14 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir {{ATLAS}} OTP applications. |
+| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 14 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir & OTP applications. |
 | [nshkrdotcom/playwriter](https://github.com/nshkrdotcom/playwriter) | 6 | Tier 3 | Elixir WSL-to-Windows browser integration |
 | [nshkrdotcom/cluster_test](https://github.com/nshkrdotcom/cluster_test) | 5 | Experimental | Distributed Erlang/Elixir test cluster management via Mix tasks |
 | [nshkrdotcom/sandbox](https://github.com/nshkrdotcom/sandbox) | 5 | Experimental | Isolated OTP application management system for Elixir/Erlang |
@@ -592,7 +592,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | 2 | Tier 3 | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK. Streaming output, progress tracking, multi-repo commits, configurable LLM backends with per-prompt overrides, and automatic git integration. |
 | [nshkrdotcom/atlas_once](https://github.com/nshkrdotcom/atlas_once) | 1 |  | Atlas Once is a filesystem-first personal memory system and Unix-native context engineering toolkit for capture, retrieval, durable notes, session tracking, repo bundling, and LLM-ready exports built from plain files, Python CLIs, and composable shell workflows. |
 | [nshkrdotcom/blitz](https://github.com/nshkrdotcom/blitz) | 1 | Tier 1 | Small parallel command runner for Elixir and Mix workspaces that executes isolated shell commands with bounded concurrency, readable prefixed output, and structured aggregated failures for monorepo tooling and internal developer workflows. |
-| [nshkrdotcom/elixir_agent_debug](https://github.com/nshkrdotcom/elixir_agent_debug) | 1 |  | Evidence-first Elixir {{ATLAS}} OTP debugging layer for Claude Code CLI and Codex CLI. |
+| [nshkrdotcom/elixir_agent_debug](https://github.com/nshkrdotcom/elixir_agent_debug) | 1 |  | Evidence-first Elixir & OTP debugging layer for Claude Code CLI and Codex CLI. |
 | [nshkrdotcom/elixir_tracer](https://github.com/nshkrdotcom/elixir_tracer) | 1 | Experimental | Local-first observability for Elixir with New Relic API parity |
 | [nshkrdotcom/pristine](https://github.com/nshkrdotcom/pristine) | 1 | Tier 3 | Shared runtime substrate and build-time bridge for first-party OpenAPI-based Elixir SDKs, including request execution, Foundation runtime wiring, and OAuth2 helpers. |
 | [nshkrdotcom/weld](https://github.com/nshkrdotcom/weld) | 1 | Featured | Deterministic Hex package projection for Elixir monorepos: audit app identities, assemble selected Mix projects into one publishable package, and verify the generated artifact end to end. |
