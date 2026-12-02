@@ -363,8 +363,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [AI SDKs](#category-nshkr-ai-sdk) | 23 |
 | [AI Infrastructure](#category-nshkr-ai-infra) | 37 |
 | [Research](#category-nshkr-research) | 13 |
-| [Medical {{CATEGORY_OVERVIEW}} Clinical Systems](#category-nshkr-medical) | 4 |
-| [ML {{CATEGORY_OVERVIEW}} Learning](#category-nshkr-ml) | 2 |
+| [Medical & Clinical Systems](#category-nshkr-medical) | 4 |
+| [ML & Learning](#category-nshkr-ml) | 2 |
 | [Security](#category-nshkr-security) | 4 |
 | [Verification](#category-nshkr-verification) | 1 |
 | [Schema](#category-nshkr-schema) | 4 |
