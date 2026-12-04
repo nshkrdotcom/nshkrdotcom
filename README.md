@@ -418,7 +418,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 39 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
-| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
+| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 37 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
 | [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 27 | Tier 2 | OpenAI Codex SDK written in Elixir |
 | [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 | Tier 2 | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
 | [nshkrdotcom/ollixir](https://github.com/nshkrdotcom/ollixir) | 5 | Tier 2 | Ollixir provides a first-class Elixir client with feature parity to the official ollama-python library. Ollixir runs large language models locally or on your infrastructure via Ollama. |
@@ -533,7 +533,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 |---|---:|---|---|
 | [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 18 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
 | [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 13 |  | Secure Computing in the AI age |
-| [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 8 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
+| [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 9 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
 | [nshkrdotcom/Shield](https://github.com/nshkrdotcom/Shield) | 0 |  | SHIELD: Secure Hierarchical Inter-agent Layer for Distributed Environments |
 
 <a id="category-nshkr-verification"></a>
