@@ -370,7 +370,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [Schema](#category-nshkr-schema) | 4 |
 | [Testing](#category-nshkr-testing) | 4 |
 | [Observability](#category-nshkr-observability) | 4 |
-| [Developer Tools](#category-nshkr-devtools) | 19 |
+| [Developer Tools](#category-nshkr-devtools) | 20 |
 | [OTP](#category-nshkr-otp) | 5 |
 | [Data](#category-nshkr-data) | 5 |
 | [Crucible Stack](#category-nshkr-crucible) | 36 |
@@ -602,6 +602,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/grand](https://github.com/nshkrdotcom/grand) | 0 | Experimental | Source-grounded requirements and assurance tooling in Elixir, with versioned behavioral evidence, auditable decisions, and explicit verification limits. |
 | [nshkrdotcom/portfolio_coder](https://github.com/nshkrdotcom/portfolio_coder) | 0 | Experimental | Code Intelligence Platform: Repository analysis, semantic code search, dependency graphs, and AI-powered code understanding built on the Portfolio RAG ecosystem. Features multi-language parsing (Elixir, Python, JavaScript, TypeScript), AST-aware chunking, call graph analysis, and intelligent code agents for review, refactoring, and documentation. |
 | [nshkrdotcom/prismatic](https://github.com/nshkrdotcom/prismatic) | 0 | Experimental | GraphQL-native Elixir SDK platform and monorepo for schema-driven providers, built as the document-first sibling to Pristine with shared runtime, code generation, provider verification, and workspace tooling for thin, configuration-driven client SDKs. |
+| [nshkrdotcom/tax](https://github.com/nshkrdotcom/tax) | 0 | Experimental | Tax is the machinery workbench for inspecting how software behaves. It connects source code, mechanisms, state transitions, formal laws, experiments, and runtime evidence through a shared semantic model. Its first iteration is a self-inspecting Elixir/Phoenix workbench for OTP and distributed systems, with an interactive offline preview. |
 
 <a id="category-nshkr-otp"></a>
 
