@@ -359,9 +359,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Category | Repositories |
 |---|---:|
-| [AI Agents](#category-nshkr-ai-agents) | 14 |
+| [AI Agents](#category-nshkr-ai-agents) | 15 |
 | [AI SDKs](#category-nshkr-ai-sdk) | 23 |
-| [AI Infrastructure](#category-nshkr-ai-infra) | 37 |
+| [AI Infrastructure](#category-nshkr-ai-infra) | 38 |
 | [Research](#category-nshkr-research) | 13 |
 | [Medical & Clinical Systems](#category-nshkr-medical) | 4 |
 | [ML & Learning](#category-nshkr-ml) | 2 |
@@ -409,6 +409,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/flowstone_ai](https://github.com/nshkrdotcom/flowstone_ai) | 1 | Experimental | FlowStone integration for altar_ai - AI-powered data pipeline assets with classify_each, enrich_each, embed_each helpers and unified telemetry |
 | [nshkrdotcom/synapse_ai](https://github.com/nshkrdotcom/synapse_ai) | 1 | Experimental | Synapse integration for altar_ai - SDK-backed LLM providers for multi-agent workflows with automatic fallback, signal handlers, and workflow actions |
 | [nshkrdotcom/extravaganza](https://github.com/nshkrdotcom/extravaganza) | 0 | Experimental | First proving-ground product app for the nshkr stack: a thin, sophisticated operations surface above AppKit that configures a generalized AI-work business engine, coordinates multi-agent execution across local and remote infrastructure, and turns distributed agent operations into a secure operator product. |
+| [nshkrdotcom/menu-nook](https://github.com/nshkrdotcom/menu-nook) | 0 | Experimental | Lightweight native x64 Win32 C17 system tray client, instant control window, and event-driven desktop capture engine (Raw Input + WinEvent + owner-only Named Pipe) with a decoupled Elixir/OTP provider SDK, Phoenix LiveView telemetry dashboard, and loopback HTTP/WebSocket protocol. |
 | [nshkrdotcom/mezzanine](https://github.com/nshkrdotcom/mezzanine) | 0 | Experimental | Neutral high-level reusable monorepo for the nshkr stack: Ash-driven business semantics, configurable workflow machinery, operational state models, and reusable application logic above AppKit and below proving-ground products, built to run global AI operations across distributed clusters through pure effects projected to execution_plane. |
 
 <a id="category-nshkr-ai-sdk"></a>
@@ -477,6 +478,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/autonomic](https://github.com/nshkrdotcom/autonomic) | 0 | Experimental | A production-oriented BEAM/OTP autonomy kernel for running an untrusted coding worker inside a disposable Linux execution domain while keeping durable authority, policy, effects, verification, recovery, and audit state in a trusted control plane. |
 | [nshkrdotcom/chassis](https://github.com/nshkrdotcom/chassis) | 0 | Experimental | Spatial & deployment plane for NSHKR: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
 | [nshkrdotcom/gepa_buildout](https://github.com/nshkrdotcom/gepa_buildout) | 0 | Experimental | Deterministic GEPA buildout examples and domain task fixtures for framework validation, redacted projections, evaluation traces, and local-first AI infrastructure. |
+| [nshkrdotcom/jarvis](https://github.com/nshkrdotcom/jarvis) | 0 | Experimental | The Elixir/OTP core of a personal cognitive operating system. Jarvis is designed to run event-driven workflows, maintain a world model and memory, and authorize actions through a deterministic kernel. It integrates with Menu Nook through a typed host contract and routes inference locally or to the cloud when disclosure is authorized. |
 | [nshkrdotcom/nshkr](https://github.com/nshkrdotcom/nshkr) | 0 | Experimental | Experimental Elixir/OTP workspace for governed AI execution. |
 | [nshkrdotcom/outer_brain](https://github.com/nshkrdotcom/outer_brain) | 0 | Experimental | Semantic runtime above Citadel for raw language intake, context assembly, model orchestration, semantic journaling, reply publication, and restart-safe intent synthesis into structured policy decisions across the stack. |
 | [nshkrdotcom/plexus](https://github.com/nshkrdotcom/plexus) | 0 | Experimental | High-concurrency Elixir actor runtime for large-scale semantic graphs, search swarms, and batched model evaluation. |
