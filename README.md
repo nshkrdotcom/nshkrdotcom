@@ -397,13 +397,13 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 79 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
-| [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 51 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
+| [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 50 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
 | [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 32 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
-| [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 21 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
-| [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 19 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
-| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 9 | Experimental | The Agent & Tool Arbitration Protocol |
-| [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 9 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
-| [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 9 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
+| [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 20 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
+| [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 18 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
+| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 8 | Experimental | The Agent & Tool Arbitration Protocol |
+| [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 8 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
+| [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 8 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
 | [nshkrdotcom/jido_hive](https://github.com/nshkrdotcom/jido_hive) | 2 | Experimental | Phoenix coordination server and embeddable Elixir client for augmented human-AI telepathy. Transforms multiplayer terminal chat into live, room-scoped structured context graphs and actionable consensus workflows. |
 | [nshkrdotcom/stack_coder](https://github.com/nshkrdotcom/stack_coder) | 2 | Experimental | An advanced Elixir-based AI coding agent focused on full-stack code generation, orchestration, and intelligent source code management. |
 | [nshkrdotcom/flowstone_ai](https://github.com/nshkrdotcom/flowstone_ai) | 1 | Experimental | FlowStone integration for altar_ai - AI-powered data pipeline assets with classify_each, enrich_each, embed_each helpers and unified telemetry |
@@ -418,8 +418,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 39 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
-| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 37 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
+| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 38 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
+| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
 | [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 27 | Tier 2 | OpenAI Codex SDK written in Elixir |
 | [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 | Tier 2 | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
 | [nshkrdotcom/ollixir](https://github.com/nshkrdotcom/ollixir) | 5 | Tier 2 | Ollixir provides a first-class Elixir client with feature parity to the official ollama-python library. Ollixir runs large language models locally or on your infrastructure via Ollama. |
@@ -448,9 +448,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 33 | Tier 2 | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
+| [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 32 | Tier 2 | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
 | [nshkrdotcom/rag_ex](https://github.com/nshkrdotcom/rag_ex) | 13 | Experimental | Elixir RAG library with multi-LLM routing (Gemini, Claude, OpenAI, Ollama), GraphRAG, knowledge graphs, modular retrievers/rerankers, composable pipelines, pgvector integration, advanced chunking, and tool-using agents. Fork of bitcrowd/rag. |
-| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 11 | Tier 2 | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
+| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 10 | Tier 2 | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
 | [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 | Tier 2 | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe modules with introspected typespecs and docs. Deterministic git-friendly output, strict CI mode, streaming, and custom helpers. Runtime via Snakepit. |
 | [nshkrdotcom/gepa_ex](https://github.com/nshkrdotcom/gepa_ex) | 6 | Experimental | Elixir implementation of GEPA: LLM-driven evolutionary optimization using Pareto-efficient search for text-based systems. Features OpenAI/Gemini integration, BEAM concurrency, OTP supervision, 218 tests with 75% coverage. |
 | [North-Shore-AI/tinkex_cookbook](https://github.com/North-Shore-AI/tinkex_cookbook) | 3 | Experimental | Elixir port of tinker-cookbook: training and evaluation recipes for the Tinker ML platform. |
@@ -493,8 +493,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/ChronoLedger](https://github.com/nshkrdotcom/ChronoLedger) | 2 |  | Hardware-Secured Temporal Blockchain |
 | [North-Shore-AI/cns](https://github.com/North-Shore-AI/cns) | 1 | Experimental | Chiral Narrative Synthesis - Dialectical reasoning framework for automated knowledge discovery |
+| [nshkrdotcom/ChronoLedger](https://github.com/nshkrdotcom/ChronoLedger) | 1 |  | Hardware-Secured Temporal Blockchain |
 | [North-Shore-AI/cns_ui](https://github.com/North-Shore-AI/cns_ui) | 0 | Experimental | Phoenix LiveView interface for CNS dialectical reasoning experiments |
 | [nshkrdotcom/anti_agents](https://github.com/nshkrdotcom/anti_agents) | 0 | Experimental | Anti Agents - Inspired by Sakana AI's String Seed of Thought paper |
 | [nshkrdotcom/architecture_mechanics](https://github.com/nshkrdotcom/architecture_mechanics) | 0 |  | Synthetic ground-truth lab for testing how sequence-mixing architectures shape transport, feature geometry, overwrite behavior, and causal legibility. |
@@ -533,9 +533,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 18 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
-| [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 13 |  | Secure Computing in the AI age |
-| [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 9 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
+| [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 17 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
+| [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 12 |  | Secure Computing in the AI age |
+| [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 8 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
 | [nshkrdotcom/Shield](https://github.com/nshkrdotcom/Shield) | 0 |  | SHIELD: Secure Hierarchical Inter-agent Layer for Distributed Environments |
 
 <a id="category-nshkr-verification"></a>
@@ -552,9 +552,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 13 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
-| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 | Tier 3 | Unified schema definition, validation, and JSON generation for Elixir |
-| [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 7 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
+| [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 12 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
+| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 10 | Tier 3 | Unified schema definition, validation, and JSON generation for Elixir |
+| [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 6 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
 | [North-Shore-AI/batch_ir](https://github.com/North-Shore-AI/batch_ir) | 0 | Experimental | Batch IR for standardized data interchange across training and inference backends. Covers text/token/chat/instruct batch types with encoding, validation, and portable schemas. |
 
 <a id="category-nshkr-testing"></a>
@@ -563,10 +563,10 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 14 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir & OTP applications. |
-| [nshkrdotcom/playwriter](https://github.com/nshkrdotcom/playwriter) | 6 | Tier 3 | Elixir WSL-to-Windows browser integration |
-| [nshkrdotcom/cluster_test](https://github.com/nshkrdotcom/cluster_test) | 5 | Experimental | Distributed Erlang/Elixir test cluster management via Mix tasks |
-| [nshkrdotcom/sandbox](https://github.com/nshkrdotcom/sandbox) | 5 | Experimental | Isolated OTP application management system for Elixir/Erlang |
+| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 13 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir & OTP applications. |
+| [nshkrdotcom/playwriter](https://github.com/nshkrdotcom/playwriter) | 5 | Tier 3 | Elixir WSL-to-Windows browser integration |
+| [nshkrdotcom/cluster_test](https://github.com/nshkrdotcom/cluster_test) | 4 | Experimental | Distributed Erlang/Elixir test cluster management via Mix tasks |
+| [nshkrdotcom/sandbox](https://github.com/nshkrdotcom/sandbox) | 4 | Experimental | Isolated OTP application management system for Elixir/Erlang |
 
 <a id="category-nshkr-observability"></a>
 
@@ -574,7 +574,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/foundation](https://github.com/nshkrdotcom/foundation) | 13 | Tier 3 | Elixir infrastructure and Observability Library |
+| [nshkrdotcom/foundation](https://github.com/nshkrdotcom/foundation) | 12 | Tier 3 | Elixir infrastructure and Observability Library |
 | [nshkrdotcom/AITrace](https://github.com/nshkrdotcom/AITrace) | 2 | Experimental | The unified observability layer for the AI Control Plane |
 | [nshkrdotcom/telemetry_reporter](https://github.com/nshkrdotcom/telemetry_reporter) | 1 | Experimental | Pachka-powered telemetry reporter for Elixir that batches client-side events, supports pluggable transports and :telemetry forwarding, and drains reliably on shutdown. |
 | [North-Shore-AI/lineage_ir](https://github.com/North-Shore-AI/lineage_ir) | 0 | Experimental | Lineage IR for cross-system traces, spans, artifacts, and provenance edges. Provides a shared event envelope and sink interface for consolidation across runtimes. |
@@ -585,10 +585,10 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/ex_dbg](https://github.com/nshkrdotcom/ex_dbg) | 11 | Experimental | State-of-the-Art Introspection and Debugging System for Elixir/Phoenix Applications |
-| [nshkrdotcom/beam_probe](https://github.com/nshkrdotcom/beam_probe) | 6 | Experimental | AI-Powered Execution Cinema Debugger for Elixir/BEAM |
+| [nshkrdotcom/ex_dbg](https://github.com/nshkrdotcom/ex_dbg) | 10 | Experimental | State-of-the-Art Introspection and Debugging System for Elixir/Phoenix Applications |
 | [nshkrdotcom/dexterity](https://github.com/nshkrdotcom/dexterity) | 6 | Tier 3 | Code Intelligence: Token-budgeted codebase context for Elixir agents. Solves context window limitations by providing a deterministic Elixir semantic graph and agent-ready Repo Map for LLMs. |
-| [nshkrdotcom/elixir_scope](https://github.com/nshkrdotcom/elixir_scope) | 5 | Experimental | Static semantic analysis for Elixir and the BEAM, combining source code, compiler evidence, and program dependence graphs to model calls, data flow, OTP actors, messaging, state transitions, supervision, and effects. |
+| [nshkrdotcom/beam_probe](https://github.com/nshkrdotcom/beam_probe) | 5 | Experimental | AI-Powered Execution Cinema Debugger for Elixir/BEAM |
+| [nshkrdotcom/elixir_scope](https://github.com/nshkrdotcom/elixir_scope) | 4 | Experimental | Static semantic analysis for Elixir and the BEAM, combining source code, compiler evidence, and program dependence graphs to model calls, data flow, OTP actors, messaging, state transitions, supervision, and effects. |
 | [nshkrdotcom/beam_audit](https://github.com/nshkrdotcom/beam_audit) | 3 | Tier 2 | Reproducible first-party security auditing for Elixir and BEAM repositories. Combines deterministic structural discovery, semantic analysis, scoped AI-assisted vulnerability adjudication, resumable evidence accounting, and actionable security reports using existing BEAM tooling. |
 | [nshkrdotcom/elixir_dashboard](https://github.com/nshkrdotcom/elixir_dashboard) | 3 | Experimental | A Phoenix LiveView performance monitoring dashboard for tracking slow endpoints and database queries |
 | [nshkrdotcom/prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | 2 | Tier 3 | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK. Streaming output, progress tracking, multi-repo commits, configurable LLM backends with per-prompt overrides, and automatic git integration. |
@@ -612,10 +612,10 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/superlearner](https://github.com/nshkrdotcom/superlearner) | 8 | Experimental | OTP Supervisor Educational Platform |
-| [nshkrdotcom/apex](https://github.com/nshkrdotcom/apex) | 4 | Experimental | Core Apex framework for OTP supervision and monitoring |
-| [nshkrdotcom/apex_ui](https://github.com/nshkrdotcom/apex_ui) | 4 | Experimental | Web UI for Apex OTP supervision and monitoring tools |
-| [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 4 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
+| [nshkrdotcom/superlearner](https://github.com/nshkrdotcom/superlearner) | 7 | Experimental | OTP Supervisor Educational Platform |
+| [nshkrdotcom/apex](https://github.com/nshkrdotcom/apex) | 3 | Experimental | Core Apex framework for OTP supervision and monitoring |
+| [nshkrdotcom/apex_ui](https://github.com/nshkrdotcom/apex_ui) | 3 | Experimental | Web UI for Apex OTP supervision and monitoring tools |
+| [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 3 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
 | [nshkrdotcom/arsenal_plug](https://github.com/nshkrdotcom/arsenal_plug) | 3 | Experimental | Phoenix/Plug adapter for Apex Arsenal framework |
 
 <a id="category-nshkr-data"></a>
