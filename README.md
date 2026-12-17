@@ -371,7 +371,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [Testing](#category-nshkr-testing) | 4 |
 | [Observability](#category-nshkr-observability) | 4 |
 | [Developer Tools](#category-nshkr-devtools) | 20 |
-| [OTP](#category-nshkr-otp) | 5 |
+| [OTP](#category-nshkr-otp) | 6 |
 | [Data](#category-nshkr-data) | 5 |
 | [Crucible Stack](#category-nshkr-crucible) | 36 |
 | [Ingot Stack](#category-nshkr-ingot) | 4 |
@@ -617,6 +617,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/apex_ui](https://github.com/nshkrdotcom/apex_ui) | 3 | Experimental | Web UI for Apex OTP supervision and monitoring tools |
 | [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 3 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
 | [nshkrdotcom/arsenal_plug](https://github.com/nshkrdotcom/arsenal_plug) | 3 | Experimental | Phoenix/Plug adapter for Apex Arsenal framework |
+| [nshkrdotcom/sub](https://github.com/nshkrdotcom/sub) | 0 | Experimental | Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians. Binary stdin, stdout and stderr, interactive terminals, backpressure and process-tree cancellation. Processes terminate with the BEAM by default; opt into recovery to reconnect to the same surviving process and replay retained output after a VM restart. |
 
 <a id="category-nshkr-data"></a>
 
