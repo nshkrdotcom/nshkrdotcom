@@ -398,7 +398,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 |---|---:|---|---|
 | [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 79 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
 | [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 50 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
-| [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 32 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
+| [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 33 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
 | [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 20 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
 | [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 18 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
 | [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 8 | Experimental | The Agent & Tool Arbitration Protocol |
@@ -533,7 +533,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 17 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
+| [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 18 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
 | [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 12 |  | Secure Computing in the AI age |
 | [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 8 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
 | [nshkrdotcom/Shield](https://github.com/nshkrdotcom/Shield) | 0 |  | SHIELD: Secure Hierarchical Inter-agent Layer for Distributed Environments |
