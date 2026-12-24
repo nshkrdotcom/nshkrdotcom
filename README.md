@@ -419,7 +419,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 38 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
-| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 37 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
+| [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
 | [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 28 | Tier 2 | OpenAI Codex SDK written in Elixir |
 | [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 | Tier 2 | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
 | [nshkrdotcom/ollixir](https://github.com/nshkrdotcom/ollixir) | 5 | Tier 2 | Ollixir provides a first-class Elixir client with feature parity to the official ollama-python library. Ollixir runs large language models locally or on your infrastructure via Ollama. |
