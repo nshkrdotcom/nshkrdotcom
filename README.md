@@ -396,7 +396,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 79 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
+| [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 80 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
 | [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 50 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
 | [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 33 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
 | [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 20 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
