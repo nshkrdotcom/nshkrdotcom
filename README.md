@@ -400,7 +400,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 50 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
 | [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 33 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
 | [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 20 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
-| [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 18 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
+| [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 19 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
 | [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 8 | Experimental | The Agent & Tool Arbitration Protocol |
 | [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 8 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
 | [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 8 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
