@@ -1,0 +1,184 @@
+{
+  "language_overrides": {
+    "nshkrdotcom/sub": "Elixir / Rust",
+    "nshkrdotcom/menu-nook": "C17 / Elixir",
+    "nshkrdotcom/tax": "Elixir / Phoenix",
+    "nshkrdotcom/jarvis": "Elixir / OTP",
+    "nshkrdotcom/hold_ledger": "Elixir / Lean 4",
+    "nshkrdotcom/snakepit": "Elixir / Python",
+    "nshkrdotcom/snakebridge": "Elixir / Python",
+    "nshkrdotcom/cgl": "Python / PyTorch",
+    "nshkrdotcom/gct": "Python / PyTorch",
+    "nshkrdotcom/med_ex": "Elixir / WebRTC",
+    "nshkrdotcom/med_fabric": "Elixir / FHIR"
+  },
+  "frontiers": [
+    {
+      "slug": "os-custody-runtimes",
+      "title": "OS Custody & Polyglot Runtimes",
+      "languages": "Elixir / Rust / Python",
+      "highlights": [
+        "nshkrdotcom/sub",
+        "nshkrdotcom/snakepit",
+        "nshkrdotcom/snakebridge",
+        "nshkrdotcom/execution_plane"
+      ],
+      "match_repos": [
+        "nshkrdotcom/sub",
+        "nshkrdotcom/snakepit",
+        "nshkrdotcom/snakebridge",
+        "nshkrdotcom/execution_plane",
+        "nshkrdotcom/cli_subprocess_core",
+        "nshkrdotcom/external_runtime_transport",
+        "nshkrdotcom/sandbox",
+        "nshkrdotcom/alkahest"
+      ],
+      "match_categories": ["nshkr-otp", "nshkr-distributed"]
+    },
+    {
+      "slug": "agent-sdks-orchestration",
+      "title": "AI Agent SDKs & Orchestration",
+      "languages": "Elixir",
+      "highlights": [
+        "nshkrdotcom/claude_agent_sdk",
+        "nshkrdotcom/codex_sdk",
+        "nshkrdotcom/gemini_ex",
+        "nshkrdotcom/trinity_coordinator"
+      ],
+      "match_repos": [
+        "nshkrdotcom/trinity_coordinator",
+        "nshkrdotcom/synapse",
+        "nshkrdotcom/claude_agent_sdk",
+        "nshkrdotcom/gemini_ex",
+        "nshkrdotcom/codex_sdk",
+        "nshkrdotcom/agent_session_manager",
+        "nshkrdotcom/antigravity_cli_sdk",
+        "nshkrdotcom/ollixir",
+        "nshkrdotcom/inference",
+        "nshkrdotcom/dspex",
+        "nshkrdotcom/nshkr",
+        "nshkrdotcom/citadel",
+        "nshkrdotcom/mezzanine",
+        "nshkrdotcom/outer_brain"
+      ],
+      "match_categories": ["nshkr-ai-agents", "nshkr-ai-sdk"]
+    },
+    {
+      "slug": "mechinterp-safety",
+      "title": "Mechanistic Interpretability & AI Safety",
+      "languages": "Python / PyTorch / Elixir",
+      "highlights": [
+        "nshkrdotcom/cgl",
+        "nshkrdotcom/gct",
+        "nshkrdotcom/mwb",
+        "north-shore-ai/tinkex"
+      ],
+      "match_repos": [
+        "nshkrdotcom/cgl",
+        "nshkrdotcom/gct",
+        "nshkrdotcom/architecture_mechanics",
+        "nshkrdotcom/attention_lab",
+        "nshkrdotcom/superposition_zoo",
+        "nshkrdotcom/mwb",
+        "nshkrdotcom/mil",
+        "nshkrdotcom/learning",
+        "nshkrdotcom/latent_investigator",
+        "nshkrdotcom/pc-alm",
+        "north-shore-ai/llmguard",
+        "north-shore-ai/tinkex"
+      ],
+      "match_categories": ["nshkr-research", "nshkr-ml"]
+    },
+    {
+      "slug": "verification-analysis",
+      "title": "Formal Verification & Static Analysis",
+      "languages": "Elixir / Lean 4 / Phoenix",
+      "highlights": [
+        "nshkrdotcom/hold_ledger",
+        "nshkrdotcom/beam_audit",
+        "nshkrdotcom/tax",
+        "nshkrdotcom/elixir_scope"
+      ],
+      "match_repos": [
+        "nshkrdotcom/hold_ledger",
+        "nshkrdotcom/beam_audit",
+        "nshkrdotcom/tax",
+        "nshkrdotcom/elixir_scope",
+        "nshkrdotcom/beamcompass",
+        "nshkrdotcom/grand",
+        "nshkrdotcom/reach_demo",
+        "nshkrdotcom/ex_dbg",
+        "nshkrdotcom/beam_probe",
+        "nshkrdotcom/aska"
+      ],
+      "match_categories": ["nshkr-verification", "nshkr-security", "nshkr-observability"]
+    },
+    {
+      "slug": "realtime-media-clinical",
+      "title": "Real-Time Media & High-Integrity Streams",
+      "languages": "Elixir / C++ / WASM / WebRTC",
+      "highlights": [
+        "nshkrdotcom/med_ex",
+        "nshkrdotcom/med_fabric",
+        "nshkrdotcom/medlum",
+        "nshkrdotcom/medlum_lab"
+      ],
+      "match_repos": [
+        "nshkrdotcom/med_ex",
+        "nshkrdotcom/med_fabric",
+        "nshkrdotcom/medlum",
+        "nshkrdotcom/medlum_lab",
+        "nshkrdotcom/youtube_audio_dl"
+      ],
+      "match_categories": ["nshkr-medical"]
+    },
+    {
+      "slug": "cognitive-native-ui",
+      "title": "Personal Cognitive Systems & Native UI",
+      "languages": "C17 / Elixir / QML / Python",
+      "highlights": [
+        "nshkrdotcom/jarvis",
+        "nshkrdotcom/menu-nook",
+        "nshkrdotcom/fount",
+        "nshkrdotcom/omarchy-beam-deck"
+      ],
+      "match_repos": [
+        "nshkrdotcom/jarvis",
+        "nshkrdotcom/menu-nook",
+        "nshkrdotcom/fount",
+        "nshkrdotcom/omarchy-beam-deck",
+        "nshkrdotcom/omarchy-chronicle",
+        "nshkrdotcom/switchyard",
+        "nshkrdotcom/jido_hive",
+        "nshkrdotcom/atlas_once",
+        "nshkrdotcom/playwriter"
+      ],
+      "match_categories": ["nshkr-omarchy", "nshkr-ui", "nshkr-browser"]
+    },
+    {
+      "slug": "elixir-engineering-tooling",
+      "title": "Monorepo, Data & OTP Tooling",
+      "languages": "Elixir / Shell",
+      "highlights": [
+        "nshkrdotcom/weld",
+        "nshkrdotcom/blitz",
+        "nshkrdotcom/flowstone",
+        "nshkrdotcom/supertester"
+      ],
+      "match_repos": [
+        "nshkrdotcom/weld",
+        "nshkrdotcom/blitz",
+        "nshkrdotcom/flowstone",
+        "nshkrdotcom/supertester",
+        "nshkrdotcom/json_remedy",
+        "nshkrdotcom/pristine",
+        "nshkrdotcom/sinter",
+        "nshkrdotcom/exdantic",
+        "nshkrdotcom/dexterity",
+        "nshkrdotcom/mix_workspace_ops",
+        "nshkrdotcom/portfolio_registry"
+      ],
+      "match_categories": ["nshkr-devtools", "nshkr-testing", "nshkr-schema", "nshkr-data"]
+    }
+  ]
+}

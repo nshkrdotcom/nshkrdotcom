@@ -2,15 +2,17 @@ name: Update README
 
 on:
   schedule:
-    - cron: '0 */12 * * *'
+    - cron: '0 */6 * * *'
   push:
     branches: [main]
     paths:
       - config/portfolio.json
       - config/nshkr_categories.json
+      - config/frontiers.json
       - templates/README.template.md
       - scripts/build_readme.sh
       - tests/test_portfolio_readme.sh
+      - assets/**
       - .github/workflows/update-readme.yml
   workflow_dispatch:
 

@@ -1,377 +1,101 @@
-# NSHKR
+<a href="https://nshkr.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nshkr-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/nshkr-banner-light.svg">
+    <img alt="NSHkr.com: North Shore Hacker &amp; Systems Lab" src="assets/nshkr-banner-light.svg" width="100%">
+  </picture>
+</a>
 
-I build Elixir libraries for developer tools, AI services, and real-time audio, and publish experiments in mechanistic interpretability. [nshkr.com](https://nshkr.com)
+**NSHkr** (`/ˈnɪʃ.kər/`, *"nish-ker"*) is an independent hacker and systems lab on Oahu, using hacker in the original builder sense across systems engineering, applied research, and product architecture. Working across Rust, C17, Lean 4, Python, and Elixir/OTP: shipping maintained libraries, publishing preregistered ML experiments (including clean nulls), delivering private systems work, and spiking boldly across domains.
 
-## Featured projects
+[nshkr.com](https://nshkr.com) · [Field Log](https://nshkr.com/#field-log) · [Ecosystem](https://nshkr.com/ecosystem/) · [Blog](https://nshkr.com/blog/) · [ASKA](https://nshkr.com/aska/) · [ChronoLedger](https://nshkr.com/chronoledger/) · [Colophon](https://nshkr.com/colophon/) · [For Agents](https://nshkr.com/for-agents/)
 
-| Repository | Package | Stars | What it does |
+| Shipped / Tiered | Public Repos (`nshkr-*`) | Frontiers | Research / Private | Latest Push |
+|---|---|---|---|---|
+| **37 libraries** (★ 692) | **198 repos** | **7 active** | **7 programs · 2 private** | [sub](https://github.com/nshkrdotcom/sub) · `2026-12-27` |
+
+## Recent Activity
+
+| Repository | Stack | Status | Pushed | Summary |
+|---|---|---|---|---|
+| [sub](https://github.com/nshkrdotcom/sub) | `Elixir / Rust` | Experimental | `2026-12-27` | Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians. Binary stdin, stdout and stderr,... |
+| [snakebridge](https://github.com/nshkrdotcom/snakebridge) | `Elixir / Python` | Tier 2 | `2026-12-27` | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe... |
+| [snakepit](https://github.com/nshkrdotcom/snakepit) | `Elixir / Python` | Tier 2 | `2026-12-27` | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates a... |
+| [gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | `Elixir` | Tier 2 | `2026-12-26` | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
+| [prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | `Elixir` | Tier 3 | `2026-12-26` | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SD... |
+| [claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | `Elixir` | Tier 2 | `2026-12-26` | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
+| [inference](https://github.com/nshkrdotcom/inference) | `Elixir` | Tier 2 | `2026-12-26` | Reusable Elixir semantic inference contracts, adapters, trace metadata, and conformance tests for local CLI agents,... |
+| [agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | `Elixir` | Tier 2 | `2026-12-26` | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversat... |
+
+## Seven Frontiers
+
+| Frontier | Stack | Repos | Highlights |
 |---|---|---:|---|
-| [weld](https://github.com/nshkrdotcom/weld) | [Hex](https://hex.pm/packages/weld) | 1 | Build and publish Hex packages from Elixir monorepos. |
+| **OS Custody & Polyglot Runtimes** | `Elixir / Rust / Python` | 13 | [sub](https://github.com/nshkrdotcom/sub) · [snakepit](https://github.com/nshkrdotcom/snakepit) · [snakebridge](https://github.com/nshkrdotcom/snakebridge) · [execution_plane](https://github.com/nshkrdotcom/execution_plane) |
+| **AI Agent SDKs & Orchestration** | `Elixir` | 42 | [claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) · [codex_sdk](https://github.com/nshkrdotcom/codex_sdk) · [gemini_ex](https://github.com/nshkrdotcom/gemini_ex) · [trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) |
+| **Mechanistic Interpretability & AI Safety** | `Python / PyTorch / Elixir` | 18 | [cgl](https://github.com/nshkrdotcom/cgl) · [gct](https://github.com/nshkrdotcom/gct) · [mwb](https://github.com/nshkrdotcom/mwb) · [tinkex](https://github.com/North-Shore-AI/tinkex) |
+| **Formal Verification & Static Analysis** | `Elixir / Lean 4 / Phoenix` | 16 | [hold_ledger](https://github.com/nshkrdotcom/hold_ledger) · [beam_audit](https://github.com/nshkrdotcom/beam_audit) · [tax](https://github.com/nshkrdotcom/tax) · [elixir_scope](https://github.com/nshkrdotcom/elixir_scope) |
+| **Real-Time Media & High-Integrity Streams** | `Elixir / C++ / WASM / WebRTC` | 5 | [med_ex](https://github.com/nshkrdotcom/med_ex) · [med_fabric](https://github.com/nshkrdotcom/med_fabric) · [medlum](https://github.com/nshkrdotcom/medlum) · [medlum_lab](https://github.com/nshkrdotcom/medlum_lab) |
+| **Personal Cognitive Systems & Native UI** | `C17 / Elixir / QML / Python` | 10 | [jarvis](https://github.com/nshkrdotcom/jarvis) · [menu-nook](https://github.com/nshkrdotcom/menu-nook) · [fount](https://github.com/nshkrdotcom/fount) · [omarchy-beam-deck](https://github.com/nshkrdotcom/omarchy-beam-deck) |
+| **Monorepo, Data & OTP Tooling** | `Elixir / Shell` | 37 | [weld](https://github.com/nshkrdotcom/weld) · [blitz](https://github.com/nshkrdotcom/blitz) · [flowstone](https://github.com/nshkrdotcom/flowstone) · [supertester](https://github.com/nshkrdotcom/supertester) |
 
-## Project tiers
+## Selected Private Systems Work
 
-### Tier 1 — Recently maintained
+| Build | Stack | Window | Summary |
+|---|---|---|---|
+| **Revisable-Future Real-Time Streaming Protocol** | `Elixir / C++ / WASM / TypeScript / WebAudio` | `Private · Jul-Aug 2026` | Custom interactive streaming protocol featuring long client-buffered futures, client-steered deterministic server re-rendering, sample-accurate timely candidate splicing, and atomic future invalidation and rebuffering over WebSocket/Opus to WebAudio AudioWorklet, with durable session recovery across server restarts. |
+| **AWS / Python Data Pipeline Evolution & Domain-Driven Elixir Prototype** | `Python / AWS / Elixir` | `Private · Oct 2025 - Jan 2026` | Evolved an existing large-scale AWS and Python data processing pipeline across Lambda, Step Functions migrations, EC2, and surrounding cloud services, while designing and spiking a domain-driven Elixir/OTP prototype to explore an alternative fault-tolerant execution model. |
+
+## Open Research
+
+Preregistered experiments with explicit controls, artifacts, and claim boundaries: a decoder is not a mechanism, an internally coherent operator is not automatically useful, and a clean null is still a result.
+
+- [CGL: Causal Generalization Laboratory](https://github.com/nshkrdotcom/cgl): ten linked experiment families testing how fine-tuning, continued adaptation, and skill composition alter open-weight model behavior. [Research plan](https://github.com/nshkrdotcom/cgl/blob/main/docs/RESEARCH_PLAN.md)
+- [Geometry of Conditional Truth](https://github.com/nshkrdotcom/gct): cross-model Qwen3-4B and Phi-4-mini replication. Across eight preregistered endpoints, Phi supported one and Qwen supported none; both remained Level 1 of 6. [Cross-model report](https://github.com/nshkrdotcom/gct/blob/main/REPORT_CROSS_MODEL.md)
+- [Architecture Mechanics](https://github.com/nshkrdotcom/architecture_mechanics), [Attention Lab](https://github.com/nshkrdotcom/attention_lab), and [Superposition Zoo](https://github.com/nshkrdotcom/superposition_zoo): controlled synthetic and matched pretraining benchmarks comparing sequence-mixing mechanisms.
+- [PC-ALM](https://github.com/nshkrdotcom/pc-alm): coordinate-relaxation inference and delayed-dual dynamics in deep predictive coding (reverse order outperforms Jacobi by 9.1 pp at matched work; random asynchrony yields no gain). [Benchmark report](https://github.com/nshkrdotcom/pc-alm/blob/main/results/f0_canonical/CANONICAL_BENCHMARK_REPORT.md)
+- [Latent Investigator](https://github.com/nshkrdotcom/latent_investigator): Elixir research instrument for competing causal hypotheses under partial observation and uncertain provenance.
+- Workbenches and records: [mwb](https://github.com/nshkrdotcom/mwb) · [mil](https://github.com/nshkrdotcom/mil) · [circuit-tracer](https://github.com/nshkrdotcom/circuit-tracer) · [learning](https://github.com/nshkrdotcom/learning)
+
+## Project Tiers
+
+**Featured Hex release:** [weld](https://github.com/nshkrdotcom/weld) ([Hex](https://hex.pm/packages/weld)) - Build and publish Hex packages from Elixir monorepos.
+
+### Tier 1: Recently maintained
 
 [hold_ledger](https://github.com/nshkrdotcom/hold_ledger) · [blitz](https://github.com/nshkrdotcom/blitz) · [cli_subprocess_core](https://github.com/nshkrdotcom/cli_subprocess_core) · [med_ex](https://github.com/nshkrdotcom/med_ex)
-### Tier 2 — Regular projects
+
+### Tier 2: Regular projects
 
 [trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) · [claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) · [gemini_ex](https://github.com/nshkrdotcom/gemini_ex) · [json_remedy](https://github.com/nshkrdotcom/json_remedy) · [codex_sdk](https://github.com/nshkrdotcom/codex_sdk) · [DSPex](https://github.com/nshkrdotcom/DSPex) · [agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) · [snakepit](https://github.com/nshkrdotcom/snakepit) · [snakebridge](https://github.com/nshkrdotcom/snakebridge) · [ollixir](https://github.com/nshkrdotcom/ollixir) · [beam_audit](https://github.com/nshkrdotcom/beam_audit) · [inference](https://github.com/nshkrdotcom/inference) · [external_runtime_transport](https://github.com/nshkrdotcom/external_runtime_transport) · [med_fabric](https://github.com/nshkrdotcom/med_fabric)
-### Tier 3 — Other projects
 
-[synapse](https://github.com/nshkrdotcom/synapse) · [flowstone](https://github.com/nshkrdotcom/flowstone) · [supertester](https://github.com/nshkrdotcom/supertester) · [foundation](https://github.com/nshkrdotcom/foundation) · [sinter](https://github.com/nshkrdotcom/sinter) · [dexterity](https://github.com/nshkrdotcom/dexterity) · [playwriter](https://github.com/nshkrdotcom/playwriter) · [tinkex](https://github.com/North-Shore-AI/tinkex) · [antigravity_cli_sdk](https://github.com/nshkrdotcom/antigravity_cli_sdk) · [execution_plane](https://github.com/nshkrdotcom/execution_plane) · [notion_sdk](https://github.com/nshkrdotcom/notion_sdk) · [prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) · [amp_sdk](https://github.com/nshkrdotcom/amp_sdk) · [github_ex](https://github.com/nshkrdotcom/github_ex) · [pristine](https://github.com/nshkrdotcom/pristine) · [typesafe_api_sdk](https://github.com/nshkrdotcom/typesafe_api_sdk) · [vllm](https://github.com/nshkrdotcom/vllm) · [cursor_cli_sdk](https://github.com/nshkrdotcom/cursor_cli_sdk) · [linear_sdk](https://github.com/nshkrdotcom/linear_sdk) · [llama_cpp_sdk](https://github.com/nshkrdotcom/llama_cpp_sdk)
+### Tier 3: Other projects
 
-## Research
+[synapse](https://github.com/nshkrdotcom/synapse) · [flowstone](https://github.com/nshkrdotcom/flowstone) · [supertester](https://github.com/nshkrdotcom/supertester) · [foundation](https://github.com/nshkrdotcom/foundation) · [sinter](https://github.com/nshkrdotcom/sinter) · [dexterity](https://github.com/nshkrdotcom/dexterity) · [playwriter](https://github.com/nshkrdotcom/playwriter) · [tinkex](https://github.com/North-Shore-AI/tinkex) · [antigravity_cli_sdk](https://github.com/nshkrdotcom/antigravity_cli_sdk) · [execution_plane](https://github.com/nshkrdotcom/execution_plane) · [notion_sdk](https://github.com/nshkrdotcom/notion_sdk) · [prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) · [amp_sdk](https://github.com/nshkrdotcom/amp_sdk) · [github_ex](https://github.com/nshkrdotcom/github_ex) · [pristine](https://github.com/nshkrdotcom/pristine) · [typesafe_api_sdk](https://github.com/nshkrdotcom/typesafe_api_sdk) · [vllm](https://github.com/nshkrdotcom/vllm) · [linear_sdk](https://github.com/nshkrdotcom/linear_sdk) · [llama_cpp_sdk](https://github.com/nshkrdotcom/llama_cpp_sdk)
 
-I publish methods, controls, artifacts, and negative results alongside the code.
+## Experimental Architecture
 
-- [Geometry of Conditional Truth](https://github.com/nshkrdotcom/gct) tests how language models carry context across changes in representation. Its preregistered evaluation supported one of eight endpoints for Phi and zero for Qwen. [Cross-model report](https://github.com/nshkrdotcom/gct/blob/main/REPORT_CROSS_MODEL.md)
-- [Architecture Mechanics](https://github.com/nshkrdotcom/architecture_mechanics), [Attention Lab](https://github.com/nshkrdotcom/attention_lab), and [Superposition Zoo](https://github.com/nshkrdotcom/superposition_zoo) compare sequence-mixing mechanisms with controlled synthetic and small-model experiments.
-- [mwb](https://github.com/nshkrdotcom/mwb) and [mil](https://github.com/nshkrdotcom/mil) are research workbenches. [Research archive](https://github.com/nshkrdotcom/learning)
+The lab also builds multi-package architectural prototypes across governed AI execution (`nshkr`, `app_kit`, `mezzanine`, `outer_brain`, `citadel`, `jido_integration`, `execution_plane`, `chassis`, `AITrace`, `stack_lab`) and clinical real-time media / medical AI (`med_ex`, `med_fabric`, `medlum`, `medlum_lab`). Each prototype tests strict ownership boundaries: products own meaning, the platform owns invariants, connectors own vendor mechanics, lower runtimes emit receipts, and neither a lossy stream nor an unverified LLM summary silently becomes the record.
 
-## Experimental
-
-<details>
-<summary>Governed execution architecture and project guide</summary>
-
-## Systems Engineering: Governed AI Execution
-
-The systems portfolio is NSHKR's BEAM-native execution stack: Elixir and OTP services with explicit ownership boundaries. The research and systems programs are distinct, but share one operating principle: important claims should resolve to inspectable evidence.
-
-**[nshkr](https://github.com/nshkrdotcom/nshkr) is the experimental composition workspace:** the composition and release workspace that assembles the owner services into reproducible monolith and distributed deployments. Its `Nshkr.Runtime` application starts those services, binds their dependencies, and decides how the assembled system boots and runs as one platform.
-
-Enterprise AI is moving from suggestion to action. The first wave helped people draft and search. The next changes records, invokes tools, and coordinates durable workflows.
-
-NSHKR is built for that transition. Its core execution path is:
-
-```text
-intent -> authority -> workflow -> effect -> receipt -> evidence -> projection -> review -> replay
-```
-
-It is not a chat UI, a single agent runtime, or a generic workflow engine. It is write-path infrastructure: the layer where AI proposals become authorized operations and where each operation produces structured, replayable institutional memory.
-
-While the core application stack manages governed execution inside the active workflow, the physical topology is materialised and managed from the outside by **Chassis**—the spatial plane stack manager designed to install, deploy, health-check, and verify the NSHKR execution environment.
-
-The platform has one hard constraint: an AI runtime may produce language, plans, code, tool calls, and operator suggestions, but it does not get a direct path to mutate the world. Every consequential action crosses typed context, authority compilation, durable workflow state, lower-runtime dispatch, receipts, evidence, and replayable proof.
-
----
-
-## The Systems Problem
-
-Enterprise software usually captures outcomes, not decisions.
-
-A discount field records the number, not why the discount was justified. A contract system records the accepted clause, not the rejected fallback positions. A support tool records closure, not why one resolution path was chosen over another. The record preserves the end state while discarding the institutional judgment that produced it.
-
-AI makes that gap operationally dangerous. As agents begin proposing and performing actions, the system has to capture the request, its authorization and review, the external effect, and the resulting evidence.
-
-Without that substrate, enterprises get automation without institutional memory.
-
----
-
-## The Core Contract
-
-Every AI-mediated action should be able to answer these questions without reading a prompt transcript:
-
-```text
-Who asked for this?
-What authority did they have?
-What workflow was active?
-Which external effect was requested?
-What actually happened?
-What evidence supports the result?
-Who reviewed or overrode it?
-Can the entire chain be replayed?
-```
-
-In NSHKR, the durable chain is explicit:
-
-```text
-Command
-  -> OperationContext
-  -> ResolvedOperationPlan
-  -> AuthorityPacket
-  -> GovernedInvocationEnvelope
-  -> ExecutionInstruction
-  -> EffectReceipt
-  -> OperationReceipt
-  -> EvidenceRecord
-  -> Projection
-  -> ReviewCase / Decision
-  -> AITrace event DAG
-```
-
-That chain is the product surface. Operators, auditors, support teams, and future automation should be able to query how work moved from request to governed action to observed result.
-
-| Question | Platform answer |
-|----------|-----------------|
-| Who asked? | actor, tenant, installation, request context |
-| Why was it allowed? | authority packet, policy refs, capability grants, lease scope |
-| What changed? | operation receipt, evidence record, projection row, review decision, lower fact |
-| Where did it run? | workflow refs, execution ids, lower receipts, runtime family refs |
-| Can it be replayed? | AITrace DAG, causation refs, idempotency keys, release manifests, proof refs |
-| Can it be stopped? | operator commands, revocation evidence, workflow signal paths, safe actions |
-| Can it cross tenants? | only when row/store tenant, actor scope, lease scope, and substrate tenant agree |
-
----
-
-## Architecture
-
-The repos form a layered execution stack. Each layer owns one class of truth and has explicit boundaries for what it must not absorb.
-
-```text
-Bootstrap & Spatial Control (Beside the Stack)
-  -> Chassis
-
-Production Composition & Release
-  -> nshkr / Nshkr.Runtime
-     -> AppKit
-     -> Mezzanine
-     -> OuterBrain / Citadel
-     -> Jido Integration
-     -> Execution Plane
-     -> Chassis reconciliation
-     -> Synapse / Extravaganza
-     -> AITrace / Projections / Reviews / Replay
-```
-
-| Layer | Responsibility |
-|-------|----------------|
-| **nshkr / Nshkr.Runtime** | Production composition root, fail-closed runtime profiles, dependency ordering, release assembly, and monolith/distributed deployment. |
-| **Chassis** | Spatial & deployment plane: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
-| **AppKit** | Product-facing commands, reads, reviews, leases, traces, and stable DTOs. |
-| **Mezzanine** | Operational truth: workflows, ledgers, binding registry, receipts, evidence, projections, reviews, and run snapshots. |
-| **OuterBrain** | Semantic context, recall, normalized AI outcomes, and semantic failure carriers. |
-| **Citadel** | Authority compilation: capabilities, constraints, policy hashes, review gates, downgrade/reject decisions. |
-| **Jido Integration** | Connector spine: manifests, operation descriptors, credential leases, governed lower invocation. |
-| **Execution Plane** | Raw effect execution across HTTP, CLI, process, sandbox, filesystem, or other lower mechanics. |
-| **AITrace** | Causal execution records, replay, redaction, audit lineage, and proof export. |
-| **StackLab** | Deterministic proof harness: scanners, acceptance gates, failure drills, and second-product validation. |
-| **GroundPlane** | Shared primitive mechanics: refs, idempotency, leases, fences, checkpoints, and persistence helpers. |
-
-The stack is a governed runtime substrate for systems where product commands become durable workflows and replayable, reviewed effects.
-
----
-
-## How Execution Works
-
-A product does not call a vendor-specific runtime directly. It submits a product-level command through AppKit using product role references such as `:issue_tracker`, `:runtime`, `:evidence`, or `:resource_effect`.
-
-Suppose a product asks to close GitHub issue 42. AppKit accepts the product command. Mezzanine records who requested it, the tenant, the intended effect, and its idempotency context. Citadel decides whether that actor may perform it. Jido Integration resolves the connector, and Execution Plane performs the call. Receipts and evidence return to the workflow, projection, review state, and trace.
-
-The important property is that every step is durable and joinable. Boundary envelopes may denormalize safety fields for local checks, but constructors reject mismatches. That prevents reference drift across workflow, receipt, projection, and replay records.
-
----
-
-## Boundary Invariants
-
-NSHKR is organized around ownership rather than product features:
-
-- product repos own product behavior and operator journeys
-- AppKit owns the public product boundary
-- Mezzanine owns reusable operational invariants
-- OuterBrain owns semantic context and normalized AI outcomes
-- Citadel owns authority and policy compilation
-- Jido Integration owns connector manifests, leases, and lower invocation envelopes
-- Execution Plane owns raw runtime mechanics and lower receipts
-- Chassis owns physical deployment and spatial reality
-- AITrace owns replayable proof
-- StackLab owns acceptance gates and failure drills
-
-The compact version is:
-
-```text
-Products own meaning.
-The platform owns operational invariants.
-Connectors own vendor mechanics.
-Execution owns raw effects.
-Chassis owns physical deployment and spatial reality.
-Trace infrastructure owns replayable proof.
-```
-
-Provider choices are allowed as data in product packs, connector manifests, receipts, traces, fixtures, and documentation. They are not allowed to become reusable platform control flow. The invariant is explicit: no vendor noun below its proper boundary, and no generic platform method that secretly delegates to provider-shaped logic.
-
----
-
-## Governed Execution Memory
-
-NSHKR's compounding asset is not chat history. It is governed execution memory.
-
-Each run captures the institutional facts that ordinary software drops:
-
-```text
-the proposed action
-the authority context
-the binding and manifest used
-the credential scope
-the external effect requested
-the lower receipt returned
-the evidence attached
-the human review or override
-the projection update
-the causal replay path
-```
-
-Over time, that becomes an enterprise decision graph grounded in actual work. It can answer:
-
-```text
-How did we handle this last time?
-Which policy allowed it?
-Which exception was approved?
-Which connector performed the action?
-What evidence supported the decision?
-Did the outcome validate the action?
-What should be done differently next time?
-```
-
-That is the enterprise analogue to the behavioral compounding loops that powered consumer platforms, adapted to enterprise realities: authority, confidentiality, tenant boundaries, credential scope, review, evidence, and auditability.
-
----
-
-## Provider-Parameterized, Not Provider-Locked
-
-Enterprise AI systems need real tools: code hosts, work trackers, and internal systems. They also need a stable way to add providers that do not exist yet.
-
-A product pack can declare concrete bindings:
-
-```text
-issue tracker -> Linear
-code host -> GitHub
-coding runtime -> Codex
-document source -> local deterministic document connector
-```
-
-But reusable AppKit and Mezzanine surfaces operate on product roles, operation classes, manifests, receipts, and projections. Provider mechanics live in connector packages or explicit adapter zones.
-
-A system that merely renames `sync_linear_issues` to `sync_source` while still hardcoding Linear underneath has not become generic. NSHKR's scanners and proof gates are designed to catch exactly that failure mode.
-
----
-
-## Proof-Driven Generality
-
-The stack is not allowed to claim generality based on one product.
-
-`extravaganza` is the first proving-ground product: a coding-operations product that uses provider-specific product semantics while routing governed work through the generic substrate. It preserves product-level concepts such as Linear issues, GitHub pull requests, Codex sessions, workpads, evidence, and cleanup, but those details remain product or connector data rather than platform control flow.
-
-The substrate must also support a neutral second product, `toy_document_review`, through the same path:
-
-```text
-source event
-  -> work item
-  -> runtime/classification
-  -> evidence
-  -> review
-  -> publication
-  -> resource effect
-  -> receipt
-  -> projection
-  -> replay
-```
-
-If `extravaganza` passes but the neutral product fails, the generic substrate claim is false. StackLab exists to make that visible before the platform decays into glued provider code.
-
----
-
-## Technical Defensibility
-
-NSHKR's defensibility comes from several compounding technical choices:
-
-- **Durable operation context.** Every governed action joins back to one operation context carrying actor, tenant, installation, trace, request, idempotency, workflow, authority, binding snapshot, and causation references.
-- **Binding registry and run snapshots.** Product roles resolve into compiled binding records, connector manifests, credential scopes, and compatibility checks. A run captures the operation plan it will use, so steady-state dispatch does not chase mutable provider configuration on every operation.
-- **Authority after resolution.** Citadel authorizes the resolved operation plan after Mezzanine knows the operation class, manifest ref, binding ref, side-effect class, required scope, and credential constraints.
-- **Compact receipts plus lineage.** Operation receipts are compact outcome records. Detailed lineage is attached through trace and evidence records, keeping projections efficient while preserving replay depth.
-- **Causal replay.** AITrace records execution as a causal DAG with predecessor references. Replay is not raw emission order; concurrent events reduce through deterministic tie-breakers and declared merge semantics.
-- **Fail-closed operator semantics.** Missing bindings, stale registry epochs, manifest mismatches, side-effect expansion, scope expansion, missing credential leases, missing confirmation policies, and registry unavailability produce stable, operator-visible failure classes.
-- **Static gates and negative controls.** StackLab enforces no-bypass, no-vendor-noun, supervised-process, generic-dispatch, manifest-dependency, Citadel-policy, and legacy-residue gates.
-
----
-
-## Why BEAM / OTP
-
-Enterprise AI execution is a distributed systems problem before it is a model problem.
-
-NSHKR is naturally aligned with the BEAM model: supervised processes, explicit failure handling, durable state machines, message passing, long-running workflows, and high-concurrency operational systems. The broader ecosystem includes OTP-native components for agent sessions, tracing, connector integration, subprocess-backed AI runtimes, and governed execution.
-
-That is why the stack separates workflow truth, authority, connector mechanics, runtime mechanics, and trace proof instead of hiding them inside one convenient agent process.
-
----
-
-## Category Position
-
-NSHKR sits between several existing categories but is not reducible to any of them.
-
-| Existing category | Limitation | NSHKR position |
-|-------------------|------------|----------------|
-| Agent frameworks | Tool execution without durable enterprise governance | Governed execution substrate |
-| Workflow engines | Procedural automation without AI-native provenance | AI-mediated workflow truth |
-| Observability platforms | Logs and spans after execution | Causal action memory |
-| GRC tools | Governance outside the action path | Governance embedded in execution |
-| Data warehouses | Read-path analytics after decisions | Write-path capture during decisions |
-| SaaS agents | Siloed provider workflows | Cross-system provider-parameterized substrate |
-
----
-
-## Start Here
-
-| If you care about | Start with | What to look for |
-|-------------------|------------|------------------|
-| Experimental composition and releases | [nshkr](https://github.com/nshkrdotcom/nshkr) | `Nshkr.Runtime`, owner-ordered services, fail-closed profiles, deployment composition, and release verification |
-| Spatial topology & stack management | [chassis](https://github.com/nshkrdotcom/chassis) | Standalone host deployment, topology manifests, node placement, rollback controls, and self-upgrades |
-| Product boundary and no-bypass rules | [app_kit](https://github.com/nshkrdotcom/app_kit), [extravaganza](https://github.com/nshkrdotcom/extravaganza) | Stable northbound DTOs, product commands, operator reads, reviews, install bootstrap, product/hazmat scans |
-| Durable operational truth | [mezzanine](https://github.com/nshkrdotcom/mezzanine) | Pack compilation, binding registry, workflow lifecycle, execution ledgers, decisions, evidence, projections |
-| Semantic and authority separation | [outer_brain](https://github.com/nshkrdotcom/outer_brain), [citadel](https://github.com/nshkrdotcom/citadel) | Context assembly, semantic outcomes, policy compilation, authority packets, governance envelopes |
-| Connector spine and lower facts | [jido_integration](https://github.com/agentjido/jido_integration) | Manifests, operation descriptors, leases, auth lifecycle, connector admission, lower-fact reads |
-| Raw runtime mechanics | [execution_plane](https://github.com/nshkrdotcom/execution_plane), [cli_subprocess_core](https://github.com/nshkrdotcom/cli_subprocess_core), [agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | Process/session/JSON-RPC lanes, sandbox posture, lower receipts, terminal and coding-session mechanics |
-| Provider families | [pristine](https://github.com/nshkrdotcom/pristine), [prismatic](https://github.com/nshkrdotcom/prismatic), [github_ex](https://github.com/nshkrdotcom/github_ex), [linear_sdk](https://github.com/nshkrdotcom/linear_sdk), [notion_sdk](https://github.com/nshkrdotcom/notion_sdk) | OpenAPI, GraphQL, REST, and connector-specific normalization without owning platform truth |
-| Python and ML runtime bridges | [snakepit](https://github.com/nshkrdotcom/snakepit), [snakebridge](https://github.com/nshkrdotcom/snakebridge), [slither](https://github.com/nshkrdotcom/slither), [DSPex](https://github.com/nshkrdotcom/DSPex) | External runtime pools, generated bindings, Python-backed pipelines, DSPy-style optimization on BEAM surfaces |
-| Clinical WebRTC, biosignal capture & medical AI | [med_ex](https://github.com/nshkrdotcom/med_ex), [med_fabric](https://github.com/nshkrdotcom/med_fabric), [medlum](https://github.com/nshkrdotcom/medlum), [medlum_lab](https://github.com/nshkrdotcom/medlum_lab) | Two-path WebRTC Opus preview + lossless 48 kHz PCM capture, transactional FHIR R4 delivery, 5-backend Docling PDF ingestion, and 5-agent clinical hallucination verification |
-| Proof and operator visibility | [stack_lab](https://github.com/nshkrdotcom/stack_lab), [AITrace](https://github.com/nshkrdotcom/AITrace), [ElixirScope](https://github.com/nshkrdotcom/ElixirScope), [switchyard](https://github.com/nshkrdotcom/switchyard) | Restart drills, fault injection, trace joins, execution cinema, operator workbench surfaces |
-
----
-
-## Engineering Principles
-
-- **One owner per durable fact.** Execution records, decision records, lower receipts, source publications, memory fragments, and operator projections each need a clear writer.
-- **Semantic richness stops at the boundary.** LLMs can propose, summarize, repair, and classify. Durable mutation requires typed intent, authority, idempotency, and an owner that can replay or reject the operation.
-- **Lower runtimes emit receipts, not meaning.** Execution Plane and provider-family packages own transport fidelity, session mechanics, placement, sandbox posture, and raw facts. Product meaning and review state live above them.
-- **Read paths still need tenant proof.** A caller-supplied run id, receipt id, issue id, or workflow id is never enough. Tenant scope has to match at the public surface, substrate authorization layer, and lower-facts boundary.
-- **Long-lived work is workflow state.** Temporal owns active workflow lifecycle where durable orchestration matters. Postgres owns facts and projections. Local queues are delivery and cleanup tools only where explicitly retained.
-- **Proof is a product surface.** Trace ids, causation, idempotency, source positions, schema hashes, release manifests, projection hashes, audit facts, and proof tokens are part of the operator contract.
-- **Generate scaffolding, keep meaning explicit.** DTOs, mappers, manifests, and bridge code can be generated when that reduces drift. Policy interpretation, pack semantics, and owner decisions remain explicit source.
-
-</details>
-
-<details>
-<summary>Clinical systems notes</summary>
-
-## Clinical & Medical Systems: Real-Time WebRTC Telemetry & Edge Clinical AI
-
-> In clinical software, neither a lossy real-time media stream nor an unverified LLM summary can silently become the medical record. The medical stack applies NSHKR's evidence-first architecture across two planes: **real-time WebRTC clinical media & device encounters** (`med_ex`, `med_fabric`) and **traceable clinical document ingestion & edge medical AI verification** (`medlum`, `medlum_lab`).
-
-| Repository | Plane & Role | Key Technical Guarantees |
-|------------|--------------|--------------------------|
-| **[med_ex](https://github.com/nshkrdotcom/med_ex)** | **Real-Time Clinical Audio & WebRTC Opus SDK** (`:med_ex`) | 48 kHz mono PCM16LE `AudioWorklet` (voice DSP disabled, sample-clock gap detection, 8-frame credit window), atomic fsynced `<file_sha256>.wav` writer, demand-driven `Membrane.Opus.Encoder` (`libopus` `:audio` mode), and replaceable `ExWebRTC` send-only preview peer with dual packet-sequence / 48 kHz sample-index clocks. |
-| **[med_fabric](https://github.com/nshkrdotcom/med_fabric)** | **Connected Remote Examination & HL7 FHIR R4 Platform** | Composes 1:1 browser P2P WebRTC talkback, replaceable `med_ex` diagnostic preview, lossless WAV capture, and fileless vitals (`pulse_rate`) in one authorized encounter. Commits explicit clinician acceptance and export intent in one locked PostgreSQL 18 transaction and delivers via HL7 FHIR R4 conditional create (`If-None-Exist`) with strict semantic read-back. |
-| **[medlum](https://github.com/nshkrdotcom/medlum)** | **Traceable Clinical Document Ingestion & Reporting App** | Phoenix LiveView platform with a 5-backend Docling PDF ingestion engine (local CPU/GPU, Docker CPU/GPU, and auto-provisioned/auto-shutdown Vast.ai cloud GPU with live SSE page progress), Gemini structured clinical summaries with `CitationSanitizer` span provenance, shallow-preload LLM telemetry, and 4-tier RBAC. |
-| **[medlum_lab](https://github.com/nshkrdotcom/medlum_lab)** | **Edge Medical AI Libraries, 5-Agent CVL & Data Pipelines** | Houses 4 OTP-native Elixir medical NLP packages (`medlum_llm` with 5-agent Clinical Verification Layer consensus, `clinical_ner_ex` hybrid rule/Bumblebee NER, `med_ontology_ex` offline ETS/DETS SNOMED-CT/ICD-10/RxNorm/LOINC lookup, `elixir_bio_clinicalbert`) and 10 synthetic EHR (Synthea/SDV/DoppelGANger) & FHIR/OMOP/MONAI pipelines. |
-
-</details>
+See the full architecture diagrams and boundary maps at [nshkr.com/ecosystem](https://nshkr.com/ecosystem/) and the chronological narrative in the [Living Field Log](https://nshkr.com/#field-log).
 
 ## Repository Atlas
 
 | Category | Repositories |
 |---|---:|
-| [AI Agents](#category-nshkr-ai-agents) | 14 |
+| [AI Agents](#category-nshkr-ai-agents) | 15 |
 | [AI SDKs](#category-nshkr-ai-sdk) | 23 |
-| [AI Infrastructure](#category-nshkr-ai-infra) | 37 |
+| [AI Infrastructure](#category-nshkr-ai-infra) | 39 |
 | [Research](#category-nshkr-research) | 13 |
-| [Medical {{CATEGORY_OVERVIEW}} Clinical Systems](#category-nshkr-medical) | 4 |
-| [ML {{CATEGORY_OVERVIEW}} Learning](#category-nshkr-ml) | 2 |
+| [Medical & Clinical Systems](#category-nshkr-medical) | 4 |
+| [ML & Learning](#category-nshkr-ml) | 2 |
 | [Security](#category-nshkr-security) | 4 |
 | [Verification](#category-nshkr-verification) | 1 |
 | [Schema](#category-nshkr-schema) | 4 |
 | [Testing](#category-nshkr-testing) | 4 |
 | [Observability](#category-nshkr-observability) | 4 |
-| [Developer Tools](#category-nshkr-devtools) | 19 |
-| [OTP](#category-nshkr-otp) | 5 |
+| [Developer Tools](#category-nshkr-devtools) | 20 |
+| [OTP](#category-nshkr-otp) | 6 |
 | [Data](#category-nshkr-data) | 5 |
 | [Crucible Stack](#category-nshkr-crucible) | 36 |
 | [Ingot Stack](#category-nshkr-ingot) | 4 |
@@ -384,8 +108,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [Misc](#category-nshkr-misc) | 1 |
 | [ML Research](#category-nshkr-ml-research) | 1 |
 | [Tools](#category-nshkr-tools) | 1 |
-| [Other Projects](#category-uncategorized) | 6 |
 
+<details>
+<summary>Browse all 198 repositories by category</summary>
 
 <a id="repositories-by-category"></a>
 
@@ -396,19 +121,20 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 79 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
-| [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 51 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
-| [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 32 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
-| [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 21 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
+| [nshkrdotcom/trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) | 80 | Tier 2 | TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion. |
+| [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) | 50 | Tier 3 | Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain). |
+| [nshkrdotcom/flowstone](https://github.com/nshkrdotcom/flowstone) | 33 | Tier 3 | Asset-first data orchestration for Elixir/BEAM. Dagster-inspired with OTP fault tolerance, LiveView dashboard, lineage tracking, checkpoint gates, and distributed execution via Oban. |
+| [nshkrdotcom/DSPex](https://github.com/nshkrdotcom/DSPex) | 20 | Tier 2 | Declarative Self Improving Elixir - DSPy Orchestration in Elixir |
 | [nshkrdotcom/ds_ex](https://github.com/nshkrdotcom/ds_ex) | 19 | Experimental | DSPEx - Declarative Self-improving Elixir   A BEAM-Native AI Program Optimization Framework |
-| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 9 | Experimental | The Agent & Tool Arbitration Protocol |
-| [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 9 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
-| [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 9 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
+| [nshkrdotcom/ALTAR](https://github.com/nshkrdotcom/ALTAR) | 8 | Experimental | The Agent & Tool Arbitration Protocol |
+| [nshkrdotcom/mabeam](https://github.com/nshkrdotcom/mabeam) | 8 | Experimental | Multi-agent systems framework for the BEAM platform - build distributed autonomous agents with OTP supervision and fault tolerance |
+| [nshkrdotcom/pipeline_ex](https://github.com/nshkrdotcom/pipeline_ex) | 8 | Experimental | Claude Code + Gemini AI collaboration orchestration tools |
 | [nshkrdotcom/jido_hive](https://github.com/nshkrdotcom/jido_hive) | 2 | Experimental | Phoenix coordination server and embeddable Elixir client for augmented human-AI telepathy. Transforms multiplayer terminal chat into live, room-scoped structured context graphs and actionable consensus workflows. |
 | [nshkrdotcom/stack_coder](https://github.com/nshkrdotcom/stack_coder) | 2 | Experimental | An advanced Elixir-based AI coding agent focused on full-stack code generation, orchestration, and intelligent source code management. |
 | [nshkrdotcom/flowstone_ai](https://github.com/nshkrdotcom/flowstone_ai) | 1 | Experimental | FlowStone integration for altar_ai - AI-powered data pipeline assets with classify_each, enrich_each, embed_each helpers and unified telemetry |
 | [nshkrdotcom/synapse_ai](https://github.com/nshkrdotcom/synapse_ai) | 1 | Experimental | Synapse integration for altar_ai - SDK-backed LLM providers for multi-agent workflows with automatic fallback, signal handlers, and workflow actions |
 | [nshkrdotcom/extravaganza](https://github.com/nshkrdotcom/extravaganza) | 0 | Experimental | First proving-ground product app for the nshkr stack: a thin, sophisticated operations surface above AppKit that configures a generalized AI-work business engine, coordinates multi-agent execution across local and remote infrastructure, and turns distributed agent operations into a secure operator product. |
+| [nshkrdotcom/menu-nook](https://github.com/nshkrdotcom/menu-nook) | 0 | Experimental | Lightweight native x64 Win32 C17 system tray client, instant control window, and event-driven desktop capture engine (Raw Input + WinEvent + owner-only Named Pipe) with a decoupled Elixir/OTP provider SDK, Phoenix LiveView telemetry dashboard, and loopback HTTP/WebSocket protocol. |
 | [nshkrdotcom/mezzanine](https://github.com/nshkrdotcom/mezzanine) | 0 | Experimental | Neutral high-level reusable monorepo for the nshkr stack: Ash-driven business semantics, configurable workflow machinery, operational state models, and reusable application logic above AppKit and below proving-ground products, built to run global AI operations across distributed clusters through pure effects projected to execution_plane. |
 
 <a id="category-nshkr-ai-sdk"></a>
@@ -417,9 +143,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 39 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
+| [nshkrdotcom/claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | 38 | Tier 2 | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
 | [nshkrdotcom/gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | 36 | Tier 2 | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
-| [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 27 | Tier 2 | OpenAI Codex SDK written in Elixir |
+| [nshkrdotcom/codex_sdk](https://github.com/nshkrdotcom/codex_sdk) | 28 | Tier 2 | OpenAI Codex SDK written in Elixir |
 | [nshkrdotcom/agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | 11 | Tier 2 | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent orchestration workflows |
 | [nshkrdotcom/ollixir](https://github.com/nshkrdotcom/ollixir) | 5 | Tier 2 | Ollixir provides a first-class Elixir client with feature parity to the official ollama-python library. Ollixir runs large language models locally or on your infrastructure via Ollama. |
 | [nshkrdotcom/typesafe_sdk](https://github.com/nshkrdotcom/typesafe_sdk) | 5 | Experimental | An idiomatic, type-safe Elixir port of the official TypeScript AI SDK (ai / ai-sdk) providing unified LLM integrations, streaming text and structured outputs, tool calling, and agentic workflows. Jev is their current flagship model and is the first System One model. |
@@ -435,8 +161,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/vllm](https://github.com/nshkrdotcom/vllm) | 1 | Tier 3 | vLLM - High-throughput, memory-efficient LLM inference engine with PagedAttention, continuous batching, CUDA/HIP optimization, quantization (GPTQ/AWQ/INT4/INT8/FP8), tensor/pipeline parallelism, OpenAI-compatible API, multi-GPU/TPU/Neuron support, prefix caching, and multi-LoRA capabilities |
 | [North-Shore-AI/crucible_prompts](https://github.com/North-Shore-AI/crucible_prompts) | 0 | Experimental | Prompt and parsing utilities for Crucible and NSAI. Provides templating, schema validation, structured output parsing, and tool-call helpers for consistent LLM IO. |
 | [North-Shore-AI/nsai_llm](https://github.com/North-Shore-AI/nsai_llm) | 0 | Experimental | Shared LLM Actions for NSAI runtimes. Wraps PortfolioCore adapters with Jido.Action semantics and CrucibleIR.Backend input/output to centralize provider access. |
-| [nshkrdotcom/cursor_cli_sdk](https://github.com/nshkrdotcom/cursor_cli_sdk) | 0 | Tier 3 | Elixir SDK for the Cursor Agent CLI (agent) — stream-json headless sessions, governed launch, and stack integration via cli_subprocess_core and agent_session_manager. Standalone execute/run APIs, external auth via CURSOR_API_KEY, multi-instance subprocess isolation, and Hex-ready docs for nshkrdotcom AI SDK consumers. |
 | [nshkrdotcom/external_runtime_transport](https://github.com/nshkrdotcom/external_runtime_transport) | 0 | Tier 2 | An Elixir-first external runtime transport foundation for AI SDK integrations, focused on clean transport boundaries, provider interoperability, protocol adapters, and production-grade documentation, packaging, and operational ergonomics for downstream nshkrdotcom runtime and SDK ecosystems. |
+| [nshkrdotcom/grok_cli_sdk](https://github.com/nshkrdotcom/grok_cli_sdk) | 0 | Experimental | Elixir SDK for the Grok CLI (grok) — stream-json headless sessions, governed launch, and stack integration via cli_subprocess_core and agent_session_manager. Standalone execute/run APIs, auth via grok login or XAI_API_KEY, multi-instance subprocess isolation, and Hex-ready docs for nshkrdotcom AI SDK consumers. |
 | [nshkrdotcom/linear_sdk](https://github.com/nshkrdotcom/linear_sdk) | 0 | Tier 3 | Elixir SDK for Linear built on Prismatic, using a schema-driven GraphQL toolchain, thin provider-specific configuration, generated operations and models, and professional docs, verification, and examples for production-grade client use. |
 | [nshkrdotcom/llama_cpp_sdk](https://github.com/nshkrdotcom/llama_cpp_sdk) | 0 | Tier 3 | Barebones Elixir wrapper and integration surface for llama.cpp experiments, local inference workflows, and future nshkr AI SDK interoperability, with repository assets, docs, and package metadata prepared for professional distribution. |
 | [nshkrdotcom/self_hosted_inference_core](https://github.com/nshkrdotcom/self_hosted_inference_core) | 0 | Experimental | Core Elixir primitives for building reliable self-hosted inference clients, provider adapters, transport boundaries, and operational controls for private AI runtimes across local, edge, and dedicated infrastructure. |
@@ -447,9 +173,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 33 | Tier 2 | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
+| [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 32 | Tier 2 | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
 | [nshkrdotcom/rag_ex](https://github.com/nshkrdotcom/rag_ex) | 13 | Experimental | Elixir RAG library with multi-LLM routing (Gemini, Claude, OpenAI, Ollama), GraphRAG, knowledge graphs, modular retrievers/rerankers, composable pipelines, pgvector integration, advanced chunking, and tool-using agents. Fork of bitcrowd/rag. |
-| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 11 | Tier 2 | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
+| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 10 | Tier 2 | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
 | [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 | Tier 2 | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe modules with introspected typespecs and docs. Deterministic git-friendly output, strict CI mode, streaming, and custom helpers. Runtime via Snakepit. |
 | [nshkrdotcom/gepa_ex](https://github.com/nshkrdotcom/gepa_ex) | 6 | Experimental | Elixir implementation of GEPA: LLM-driven evolutionary optimization using Pareto-efficient search for text-based systems. Features OpenAI/Gemini integration, BEAM concurrency, OTP supervision, 218 tests with 75% coverage. |
 | [North-Shore-AI/tinkex_cookbook](https://github.com/North-Shore-AI/tinkex_cookbook) | 3 | Experimental | Elixir port of tinker-cookbook: training and evaluation recipes for the Tinker ML platform. |
@@ -464,6 +190,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [North-Shore-AI/nsai_work](https://github.com/North-Shore-AI/nsai_work) | 1 | Experimental | NSAI.Work - Unified job scheduler for North-Shore-AI platform |
 | [North-Shore-AI/pilot](https://github.com/North-Shore-AI/pilot) | 1 | Experimental | Interactive CLI and REPL for the NSAI ecosystem—unified interface to registry, gateway, jobs, experiments, datasets, embeddings, and metrics services; tab completion with bash/zsh scripts; configurable environments; JSON output mode for scripting; escript distribution. The cockpit for North Shore AI operations. |
 | [North-Shore-AI/tiktoken_ex](https://github.com/North-Shore-AI/tiktoken_ex) | 1 | Experimental | Pure Elixir TikToken-style byte-level BPE tokenizer (Kimi K2 compatible). |
+| [North-Shore-AI/tinkerer](https://github.com/North-Shore-AI/tinkerer) | 1 | Experimental | Chiral Narrative Synthesis workspace for Thinker/Tinker LoRA pipelines, semantic fact-checking, telemetry, and reviewer-ready CNS docs. |
 | [nshkrdotcom/citadel](https://github.com/nshkrdotcom/citadel) | 1 | Experimental | The command and control layer for the AI-powered enterprise |
 | [nshkrdotcom/gepa_framework](https://github.com/nshkrdotcom/gepa_framework) | 1 | Experimental | Reusable GEPA optimizer framework for typed candidate generation, evaluation, persistence posture, tracing contracts, and deterministic prompt optimization infrastructure. |
 | [nshkrdotcom/ground_plane](https://github.com/nshkrdotcom/ground_plane) | 1 | Experimental | Shared lower infrastructure monorepo for the nshkr platform core: contracts, Postgres durability helpers, projection publication glue, lease and fence primitives, replay-safe ids, and common runtime infrastructure used by outer_brain, Citadel, jido_integration, and app-facing surfaces. |
@@ -472,11 +199,12 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/trinity_framework](https://github.com/nshkrdotcom/trinity_framework) | 1 | Experimental | Reusable TRINITY router and coordination framework for deterministic agent routing, provider pool contracts, typed coordination patterns, and local-first AI infrastructure. |
 | [North-Shore-AI/hf_hub_ex](https://github.com/North-Shore-AI/hf_hub_ex) | 0 | Experimental | Elixir client for HuggingFace Hub—dataset/model metadata, file downloads, caching, and authentication. The BEAM-native foundation for HF ecosystem ports. |
 | [North-Shore-AI/hf_peft_ex](https://github.com/North-Shore-AI/hf_peft_ex) | 0 | Experimental | Elixir port of HuggingFace's PEFT (Parameter-Efficient Fine-Tuning) library. Implements LoRA, AdaLoRA, IA3, prefix tuning, prompt tuning, and 30+ state-of-the-art PEFT methods for efficient neural network adaptation. Built for the BEAM ecosystem with native Nx/Axon integration. |
-| [North-Shore-AI/tinkerer](https://github.com/North-Shore-AI/tinkerer) | 0 | Experimental | Chiral Narrative Synthesis workspace for Thinker/Tinker LoRA pipelines, semantic fact-checking, telemetry, and reviewer-ready CNS docs. |
 | [nshkrdotcom/app_kit](https://github.com/nshkrdotcom/app_kit) | 0 | Experimental | Shared app-facing surface monorepo for the nshkr platform core: composition, wiring, host-facing surfaces, default bridges across outer_brain, Citadel, jido_integration, and read-model publication, with a stable entrypoint for product applications that should not stitch the lower stack manually. |
 | [nshkrdotcom/autonomic](https://github.com/nshkrdotcom/autonomic) | 0 | Experimental | A production-oriented BEAM/OTP autonomy kernel for running an untrusted coding worker inside a disposable Linux execution domain while keeping durable authority, policy, effects, verification, recovery, and audit state in a trusted control plane. |
 | [nshkrdotcom/chassis](https://github.com/nshkrdotcom/chassis) | 0 | Experimental | Spatial & deployment plane for NSHKR: standalone manager beside the stack that installs, provisions, health-checks, rolls back, and upgrades NSHKR installations. |
 | [nshkrdotcom/gepa_buildout](https://github.com/nshkrdotcom/gepa_buildout) | 0 | Experimental | Deterministic GEPA buildout examples and domain task fixtures for framework validation, redacted projections, evaluation traces, and local-first AI infrastructure. |
+| [nshkrdotcom/jarvis](https://github.com/nshkrdotcom/jarvis) | 0 | Experimental | The Elixir/OTP core of a personal cognitive operating system. Jarvis is designed to run event-driven workflows, maintain a world model and memory, and authorize actions through a deterministic kernel. It integrates with Menu Nook through a typed host contract and routes inference locally or to the cloud when disclosure is authorized. |
+| [nshkrdotcom/jido_integration](https://github.com/nshkrdotcom/jido_integration) | 0 | Experimental | Integration platform for connector capabilities, auth lifecycle, invocation, and durable execution review |
 | [nshkrdotcom/nshkr](https://github.com/nshkrdotcom/nshkr) | 0 | Experimental | Experimental Elixir/OTP workspace for governed AI execution. |
 | [nshkrdotcom/outer_brain](https://github.com/nshkrdotcom/outer_brain) | 0 | Experimental | Semantic runtime above Citadel for raw language intake, context assembly, model orchestration, semantic journaling, reply publication, and restart-safe intent synthesis into structured policy decisions across the stack. |
 | [nshkrdotcom/plexus](https://github.com/nshkrdotcom/plexus) | 0 | Experimental | High-concurrency Elixir actor runtime for large-scale semantic graphs, search swarms, and batched model evaluation. |
@@ -491,8 +219,8 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/ChronoLedger](https://github.com/nshkrdotcom/ChronoLedger) | 2 |  | Hardware-Secured Temporal Blockchain |
 | [North-Shore-AI/cns](https://github.com/North-Shore-AI/cns) | 1 | Experimental | Chiral Narrative Synthesis - Dialectical reasoning framework for automated knowledge discovery |
+| [nshkrdotcom/ChronoLedger](https://github.com/nshkrdotcom/ChronoLedger) | 1 |  | Hardware-Secured Temporal Blockchain |
 | [North-Shore-AI/cns_ui](https://github.com/North-Shore-AI/cns_ui) | 0 | Experimental | Phoenix LiveView interface for CNS dialectical reasoning experiments |
 | [nshkrdotcom/anti_agents](https://github.com/nshkrdotcom/anti_agents) | 0 | Experimental | Anti Agents - Inspired by Sakana AI's String Seed of Thought paper |
 | [nshkrdotcom/architecture_mechanics](https://github.com/nshkrdotcom/architecture_mechanics) | 0 |  | Synthetic ground-truth lab for testing how sequence-mixing architectures shape transport, feature geometry, overwrite behavior, and causal legibility. |
@@ -511,7 +239,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/med_ex](https://github.com/nshkrdotcom/med_ex) | 1 | Tier 1 | MedEx: The Elixir foundation for real-time medical systems. Combining a pure functional clinical core, fault-tolerant OTP, WebRTC/Opus, synchronized biosignals, auditable device control, and Phoenix LiveView to power the next generation of connected healthcare. |
+| [nshkrdotcom/med_ex](https://github.com/nshkrdotcom/med_ex) | 1 | Tier 1 | MedEx: Measurements, Events & Devices. A high-integrity Elixir foundation for real-time instrumentation, combining fault-tolerant OTP, WebRTC/Opus, synchronized signal acquisition, auditable device control, and verifiable recording. Designed for medical, industrial, scientific, and other demanding connected-device applications. |
 | [nshkrdotcom/med_fabric](https://github.com/nshkrdotcom/med_fabric) | 0 | Tier 2 | MedFabric: The open-source, Elixir-native framework for the next generation of connected medical devices and real-time healthcare. Unifying WebRTC/Opus, Phoenix LiveView, clinical signals, device telemetry, AI, and FHIR through a pure functional core and fault-tolerant OTP runtime. |
 | [nshkrdotcom/medlum](https://github.com/nshkrdotcom/medlum) | 0 | Experimental | Traceable medical AI reporting & clinical document analytics platform built with Elixir, Phoenix LiveView 1.1, Ecto/PostgreSQL, and Oban. Features multi-backend Docling PDF ingestion (local CPU/GPU & cloud), Gemini structured clinical summaries with citation provenance & confidence scoring, RBAC, and passwordless magic-link auth. |
 | [nshkrdotcom/medlum_lab](https://github.com/nshkrdotcom/medlum_lab) | 0 | Experimental | Edge-deployed medical AI & clinical verification lab: Elixir libraries for local medical LLMs (MedlumLlm, BioClinicalBERT, NER, SNOMED/ICD-10/RxNorm/LOINC ontologies via Ollama), 5-agent hallucination verification, synthetic EHR data (Synthea, SDV, DoppelGANger), and FHIR/OMOP/MONAI pipelines. |
@@ -532,7 +260,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
 | [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | 18 |  | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits |
-| [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 13 |  | Secure Computing in the AI age |
+| [nshkrdotcom/ASKA](https://github.com/nshkrdotcom/ASKA) | 12 |  | Secure Computing in the AI age |
 | [nshkrdotcom/pqc-hqc](https://github.com/nshkrdotcom/pqc-hqc) | 8 |  | Post-quantum cryptographic implementation of HQC (Hamming Quasi-Cyclic) - a NIST PQC candidate for quantum-resistant key encapsulation using code-based cryptography |
 | [nshkrdotcom/Shield](https://github.com/nshkrdotcom/Shield) | 0 |  | SHIELD: Secure Hierarchical Inter-agent Layer for Distributed Environments |
 
@@ -550,9 +278,9 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 13 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
-| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 11 | Tier 3 | Unified schema definition, validation, and JSON generation for Elixir |
-| [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 7 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
+| [nshkrdotcom/exdantic](https://github.com/nshkrdotcom/exdantic) | 12 | Experimental | A powerful, flexible schema definition and validation library for Elixir, inspired by Python's Pydantic. |
+| [nshkrdotcom/sinter](https://github.com/nshkrdotcom/sinter) | 10 | Tier 3 | Unified schema definition, validation, and JSON generation for Elixir |
+| [nshkrdotcom/perimeter](https://github.com/nshkrdotcom/perimeter) | 6 | Experimental | Advanced typing and type validation mechanism for Elixir - runtime type checking and contract enforcement for BEAM applications |
 | [North-Shore-AI/batch_ir](https://github.com/North-Shore-AI/batch_ir) | 0 | Experimental | Batch IR for standardized data interchange across training and inference backends. Covers text/token/chat/instruct batch types with encoding, validation, and portable schemas. |
 
 <a id="category-nshkr-testing"></a>
@@ -561,10 +289,10 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 14 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir & OTP applications. |
-| [nshkrdotcom/playwriter](https://github.com/nshkrdotcom/playwriter) | 6 | Tier 3 | Elixir WSL-to-Windows browser integration |
-| [nshkrdotcom/cluster_test](https://github.com/nshkrdotcom/cluster_test) | 5 | Experimental | Distributed Erlang/Elixir test cluster management via Mix tasks |
-| [nshkrdotcom/sandbox](https://github.com/nshkrdotcom/sandbox) | 5 | Experimental | Isolated OTP application management system for Elixir/Erlang |
+| [nshkrdotcom/supertester](https://github.com/nshkrdotcom/supertester) | 13 | Tier 3 | A battle-hardened testing toolkit for building robust and resilient Elixir & OTP applications. |
+| [nshkrdotcom/playwriter](https://github.com/nshkrdotcom/playwriter) | 5 | Tier 3 | Elixir WSL-to-Windows browser integration |
+| [nshkrdotcom/cluster_test](https://github.com/nshkrdotcom/cluster_test) | 4 | Experimental | Distributed Erlang/Elixir test cluster management via Mix tasks |
+| [nshkrdotcom/sandbox](https://github.com/nshkrdotcom/sandbox) | 4 | Experimental | Isolated OTP application management system for Elixir/Erlang |
 
 <a id="category-nshkr-observability"></a>
 
@@ -572,7 +300,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/foundation](https://github.com/nshkrdotcom/foundation) | 13 | Tier 3 | Elixir infrastructure and Observability Library |
+| [nshkrdotcom/foundation](https://github.com/nshkrdotcom/foundation) | 12 | Tier 3 | Elixir infrastructure and Observability Library |
 | [nshkrdotcom/AITrace](https://github.com/nshkrdotcom/AITrace) | 2 | Experimental | The unified observability layer for the AI Control Plane |
 | [nshkrdotcom/telemetry_reporter](https://github.com/nshkrdotcom/telemetry_reporter) | 1 | Experimental | Pachka-powered telemetry reporter for Elixir that batches client-side events, supports pluggable transports and :telemetry forwarding, and drains reliably on shutdown. |
 | [North-Shore-AI/lineage_ir](https://github.com/North-Shore-AI/lineage_ir) | 0 | Experimental | Lineage IR for cross-system traces, spans, artifacts, and provenance edges. Provides a shared event envelope and sink interface for consolidation across runtimes. |
@@ -583,12 +311,12 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/ex_dbg](https://github.com/nshkrdotcom/ex_dbg) | 11 | Experimental | State-of-the-Art Introspection and Debugging System for Elixir/Phoenix Applications |
-| [nshkrdotcom/beam_probe](https://github.com/nshkrdotcom/beam_probe) | 6 | Experimental | AI-Powered Execution Cinema Debugger for Elixir/BEAM |
+| [nshkrdotcom/ex_dbg](https://github.com/nshkrdotcom/ex_dbg) | 10 | Experimental | State-of-the-Art Introspection and Debugging System for Elixir/Phoenix Applications |
 | [nshkrdotcom/dexterity](https://github.com/nshkrdotcom/dexterity) | 6 | Tier 3 | Code Intelligence: Token-budgeted codebase context for Elixir agents. Solves context window limitations by providing a deterministic Elixir semantic graph and agent-ready Repo Map for LLMs. |
-| [nshkrdotcom/elixir_scope](https://github.com/nshkrdotcom/elixir_scope) | 5 | Experimental | Static semantic analysis for Elixir and the BEAM, combining source code, compiler evidence, and program dependence graphs to model calls, data flow, OTP actors, messaging, state transitions, supervision, and effects. |
+| [nshkrdotcom/beam_probe](https://github.com/nshkrdotcom/beam_probe) | 5 | Experimental | AI-Powered Execution Cinema Debugger for Elixir/BEAM |
+| [nshkrdotcom/elixir_scope](https://github.com/nshkrdotcom/elixir_scope) | 4 | Experimental | Static semantic analysis for Elixir and the BEAM, combining source code, compiler evidence, and program dependence graphs to model calls, data flow, OTP actors, messaging, state transitions, supervision, and effects. |
+| [nshkrdotcom/beam_audit](https://github.com/nshkrdotcom/beam_audit) | 3 | Tier 2 | Reproducible first-party security auditing for Elixir and BEAM repositories. Combines deterministic structural discovery, semantic analysis, scoped AI-assisted vulnerability adjudication, resumable evidence accounting, and actionable security reports using existing BEAM tooling. |
 | [nshkrdotcom/elixir_dashboard](https://github.com/nshkrdotcom/elixir_dashboard) | 3 | Experimental | A Phoenix LiveView performance monitoring dashboard for tracking slow endpoints and database queries |
-| [nshkrdotcom/beam_audit](https://github.com/nshkrdotcom/beam_audit) | 2 | Tier 2 | Reproducible first-party security auditing for Elixir and BEAM repositories. Combines deterministic structural discovery, semantic analysis, scoped AI-assisted vulnerability adjudication, resumable evidence accounting, and actionable security reports using existing BEAM tooling. |
 | [nshkrdotcom/prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | 2 | Tier 3 | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK. Streaming output, progress tracking, multi-repo commits, configurable LLM backends with per-prompt overrides, and automatic git integration. |
 | [nshkrdotcom/atlas_once](https://github.com/nshkrdotcom/atlas_once) | 1 |  | Atlas Once is a filesystem-first personal memory system and Unix-native context engineering toolkit for capture, retrieval, durable notes, session tracking, repo bundling, and LLM-ready exports built from plain files, Python CLIs, and composable shell workflows. |
 | [nshkrdotcom/blitz](https://github.com/nshkrdotcom/blitz) | 1 | Tier 1 | Small parallel command runner for Elixir and Mix workspaces that executes isolated shell commands with bounded concurrency, readable prefixed output, and structured aggregated failures for monorepo tooling and internal developer workflows. |
@@ -602,6 +330,7 @@ NSHKR sits between several existing categories but is not reducible to any of th
 | [nshkrdotcom/grand](https://github.com/nshkrdotcom/grand) | 0 | Experimental | Source-grounded requirements and assurance tooling in Elixir, with versioned behavioral evidence, auditable decisions, and explicit verification limits. |
 | [nshkrdotcom/portfolio_coder](https://github.com/nshkrdotcom/portfolio_coder) | 0 | Experimental | Code Intelligence Platform: Repository analysis, semantic code search, dependency graphs, and AI-powered code understanding built on the Portfolio RAG ecosystem. Features multi-language parsing (Elixir, Python, JavaScript, TypeScript), AST-aware chunking, call graph analysis, and intelligent code agents for review, refactoring, and documentation. |
 | [nshkrdotcom/prismatic](https://github.com/nshkrdotcom/prismatic) | 0 | Experimental | GraphQL-native Elixir SDK platform and monorepo for schema-driven providers, built as the document-first sibling to Pristine with shared runtime, code generation, provider verification, and workspace tooling for thin, configuration-driven client SDKs. |
+| [nshkrdotcom/tax](https://github.com/nshkrdotcom/tax) | 0 | Experimental | Tax is the machinery workbench for inspecting how software behaves. It connects source code, mechanisms, state transitions, formal laws, experiments, and runtime evidence through a shared semantic model. Its first iteration is a self-inspecting Elixir/Phoenix workbench for OTP and distributed systems, with an interactive offline preview. |
 
 <a id="category-nshkr-otp"></a>
 
@@ -609,11 +338,12 @@ NSHKR sits between several existing categories but is not reducible to any of th
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/superlearner](https://github.com/nshkrdotcom/superlearner) | 8 | Experimental | OTP Supervisor Educational Platform |
-| [nshkrdotcom/apex](https://github.com/nshkrdotcom/apex) | 4 | Experimental | Core Apex framework for OTP supervision and monitoring |
-| [nshkrdotcom/apex_ui](https://github.com/nshkrdotcom/apex_ui) | 4 | Experimental | Web UI for Apex OTP supervision and monitoring tools |
-| [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 4 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
+| [nshkrdotcom/superlearner](https://github.com/nshkrdotcom/superlearner) | 7 | Experimental | OTP Supervisor Educational Platform |
+| [nshkrdotcom/apex](https://github.com/nshkrdotcom/apex) | 3 | Experimental | Core Apex framework for OTP supervision and monitoring |
+| [nshkrdotcom/apex_ui](https://github.com/nshkrdotcom/apex_ui) | 3 | Experimental | Web UI for Apex OTP supervision and monitoring tools |
+| [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 3 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
 | [nshkrdotcom/arsenal_plug](https://github.com/nshkrdotcom/arsenal_plug) | 3 | Experimental | Phoenix/Plug adapter for Apex Arsenal framework |
+| [nshkrdotcom/sub](https://github.com/nshkrdotcom/sub) | 0 | Experimental | Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians. Binary stdin, stdout and stderr, interactive terminals, backpressure and process-tree cancellation. Processes terminate with the BEAM by default; opt into recovery to reconnect to the same surviving process and replay retained output after a VM restart. |
 
 <a id="category-nshkr-data"></a>
 
@@ -758,27 +488,16 @@ NSHKR sits between several existing categories but is not reducible to any of th
 |---|---:|---|---|
 | [nshkrdotcom/mix_workspace_ops](https://github.com/nshkrdotcom/mix_workspace_ops) | 0 | Experimental | Operator-first Elixir workspace tooling for safe local sibling dependency overlays, dependency-DAG planning, isolated Mix execution, reproducible Hex verification, and fail-closed releases across standalone projects and ponchos. |
 
-<a id="category-uncategorized"></a>
-
-### Other Projects
-
-| Repository | Stars | Status | Description |
-|---|---:|---|---|
-| [nshkrdotcom/docs](https://github.com/nshkrdotcom/docs) | 2 |  | Docs |
-| [nshkrdotcom/HackTUI-Hermes-Jido](https://github.com/nshkrdotcom/HackTUI-Hermes-Jido) | 2 |  | HackTUI is a terminal-first purple-team AI powered security operations platform built in Elixir on the BEAM. |
-| [nshkrdotcom/nshkrdotcom](https://github.com/nshkrdotcom/nshkrdotcom) | 2 |  | Personal GitHub profile README with Elixir/AI projects and LLM reliability research |
-| [nshkrdotcom/jido_integration](https://github.com/nshkrdotcom/jido_integration) | 0 | Experimental |  |
-| [nshkrdotcom/reach_demo](https://github.com/nshkrdotcom/reach_demo) | 0 | Experimental | Minimal, reproducible Elixir projects investigating Reach 2.8.4 limitations in GenServer state flow, message passing, supervision analysis, graph identities, and macro-to-BEAM source mapping. |
-| [nshkrdotcom/req_llm_zai](https://github.com/nshkrdotcom/req_llm_zai) | 0 |  | Z.AI provider for ReqLLM - OpenAI-compatible GLM models |
-
-
 <!-- ATLAS END -->
+
+</details>
 
 ## Related
 
 | Resource | Description |
 |----------|-------------|
-| [@North-Shore-AI](https://github.com/North-Shore-AI) | Organization-level ML reliability, experimentation, labeling, and research stacks |
-| [nsai.online](https://nsai.online) | Organization site and ecosystem entry point |
-| [nsai.space](https://nsai.space) | Research, experiments, and long-form exploration |
-| [nsai.store](https://nsai.store) | Package and distribution catalog |
+| [nshkr.com](https://nshkr.com) | North Shore Hacker & Systems Lab homepage and Seven Frontiers map |
+| [Living Field Log](https://nshkr.com/#field-log) | Reverse-chronological monthly dispatches, repos, and private milestones |
+| [@North-Shore-AI](https://github.com/North-Shore-AI) | Organization-level ML reliability, Crucible evaluation, labeling, and training stacks |
+| [Colophon](https://nshkr.com/colophon/) | Witness mark, CAD construction geometry, fixed inks, and typography |
+| [For Agents](https://nshkr.com/for-agents/) | Machine-readable orientation (`/llms.txt`, `/ai.txt`, `/agents.txt`) |
