@@ -74,12 +74,7 @@ if [[ -n "$latest_name" ]]; then
     latest_cell="[$latest_name]($latest_url) · \`$latest_date\`"
 fi
 
-snapshot=$(cat <<EOF
-| Shipped / Tiered | Public Repos (\`nshkr-*\`) | Frontiers | Research / Private | Latest Push |
-|---|---|---|---|---|
-| **$tiered_count libraries** (★ $total_stars) | **$repo_count repos** | **7 active** | **7 programs · 2 private** | $latest_cell |
-EOF
-)
+activity_line="${repo_count} public repos (\`nshkr-*\`) · ${tiered_count} tiered libraries (★ ${total_stars}) · latest push: ${latest_cell}"
 
 recent_rows=$(jq -r '
     [.featured[].id] as $featured |
@@ -143,7 +138,7 @@ for category in "${categories[@]}"; do
     printf -v atlas '%s<a id="category-%s"></a>\n\n### %s\n\n| Repository | Stars | Status | Description |\n|---|---:|---|---|\n%s\n\n' "$atlas" "$category" "$name" "$rows"
 done
 
-export SNAPSHOT_VAL="$snapshot"
+export ACTIVITY_LINE_VAL="$activity_line"
 export RECENT_VAL="$recent_activity"
 export FRONTIERS_VAL="$frontiers_table"
 export FEATURED_VAL="$featured_line"
@@ -159,7 +154,7 @@ from pathlib import Path
 
 tpl = Path(sys.argv[1]).read_text(encoding="utf-8")
 replacements = {
-    "{{SNAPSHOT}}": os.environ["SNAPSHOT_VAL"],
+    "{{ACTIVITY_LINE}}": os.environ["ACTIVITY_LINE_VAL"],
     "{{RECENT_ACTIVITY}}": os.environ["RECENT_VAL"],
     "{{FRONTIERS}}": os.environ["FRONTIERS_VAL"],
     "{{FEATURED_LINE}}": os.environ["FEATURED_VAL"],

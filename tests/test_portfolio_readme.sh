@@ -85,6 +85,7 @@ assert "| 999 |  | Research & development |" in atlas
 
 assert "{{" not in readme
 assert "—" not in readme
+assert "living field log" not in lower
 for dead in ("nsai.online", "nsai.space", "nsai.store"):
     assert dead not in lower, f"Dead domain found: {dead}"
 for forbidden in ("soul_eq", "souleq", "atrillion", "tessera", "medlum_private"):

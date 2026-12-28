@@ -3,18 +3,18 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/nshkr-banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/nshkr-banner-light.svg">
-      <img alt="NSHkr.com: North Shore Hacker &amp; Systems Lab" src="assets/nshkr-banner-light.svg" width="100%">
+      <img alt="NSHkr.com: North Shore Hacker &amp; Systems Lab" src="assets/nshkr-banner-light.svg" width="440">
     </picture>
   </a>
 </p>
 
-**NSHkr** (`/ˈnɪʃ.kər/`, *"nish-ker"*) is an independent hacker and systems lab on Oahu, using hacker in the original builder sense across systems engineering, applied research, and product architecture. Working across Rust, C17, Lean 4, Python, and Elixir/OTP: shipping maintained libraries, publishing preregistered ML experiments (including clean nulls), delivering private systems work, and spiking boldly across domains.
+**NSHkr** (`/ˈnɪʃ.kər/`, *"nish-ker"*) works across Rust, C17, Lean 4, Python, and Elixir/OTP: maintained Hex libraries, preregistered ML experiments including clean nulls, private systems work, and unfinished spikes.
 
-[nshkr.com](https://nshkr.com) · [Field Log](https://nshkr.com/#field-log) · [Ecosystem](https://nshkr.com/ecosystem/) · [Blog](https://nshkr.com/blog/) · [ASKA](https://nshkr.com/aska/) · [ChronoLedger](https://nshkr.com/chronoledger/) · [Colophon](https://nshkr.com/colophon/) · [For Agents](https://nshkr.com/for-agents/)
-
-{{SNAPSHOT}}
+[nshkr.com](https://nshkr.com) · [Field Log](https://nshkr.com/#field-log) · [Ecosystem](https://nshkr.com/ecosystem/) · [ASKA](https://nshkr.com/aska/) · [ChronoLedger](https://nshkr.com/chronoledger/)
 
 ## Recent Activity
+
+{{ACTIVITY_LINE}}
 
 {{RECENT_ACTIVITY}}
 
@@ -50,7 +50,7 @@ Preregistered experiments with explicit controls, artifacts, and claim boundarie
 
 The lab also builds multi-package architectural prototypes across governed AI execution (`nshkr`, `app_kit`, `mezzanine`, `outer_brain`, `citadel`, `jido_integration`, `execution_plane`, `chassis`, `AITrace`, `stack_lab`) and clinical real-time media / medical AI (`med_ex`, `med_fabric`, `medlum`, `medlum_lab`). Each prototype tests strict ownership boundaries: products own meaning, the platform owns invariants, connectors own vendor mechanics, lower runtimes emit receipts, and neither a lossy stream nor an unverified LLM summary silently becomes the record.
 
-See the full architecture diagrams and boundary maps at [nshkr.com/ecosystem](https://nshkr.com/ecosystem/) and the chronological narrative in the [Living Field Log](https://nshkr.com/#field-log).
+See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https://nshkr.com/ecosystem/) and the chronological entries in the [Field Log](https://nshkr.com/#field-log).
 
 ## Repository Atlas
 
@@ -74,7 +74,5 @@ See the full architecture diagrams and boundary maps at [nshkr.com/ecosystem](ht
 | Resource | Description |
 |----------|-------------|
 | [nshkr.com](https://nshkr.com) | North Shore Hacker & Systems Lab homepage and Seven Frontiers map |
-| [Living Field Log](https://nshkr.com/#field-log) | Reverse-chronological monthly dispatches, repos, and private milestones |
+| [Field Log](https://nshkr.com/#field-log) | Reverse-chronological monthly dispatches, repos, and private milestones |
 | [@North-Shore-AI](https://github.com/North-Shore-AI) | Organization-level ML reliability, Crucible evaluation, labeling, and training stacks |
-| [Colophon](https://nshkr.com/colophon/) | Witness mark, CAD construction geometry, fixed inks, and typography |
-| [For Agents](https://nshkr.com/for-agents/) | Machine-readable orientation (`/llms.txt`, `/ai.txt`, `/agents.txt`) |
