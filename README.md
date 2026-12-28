@@ -14,11 +14,11 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [sub](https://github.com/nshkrdotcom/sub) · `2026-12-27`
+198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakepit](https://github.com/nshkrdotcom/snakepit) · `2026-12-28`
 
-- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-27`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
-- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-27`): Compile-time Elixir code generator for Python library bindings.
-- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-27`): High-performance, generalized process pooler and session manager for external language integrations.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Generate Elixir bindings for Python and Rust libraries.
+- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-28`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
 - **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
 - **[claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk)** (`Elixir` · Tier 2 · `2026-12-26`): An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing
@@ -171,8 +171,8 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 |---|---:|---|---|
 | [nshkrdotcom/json_remedy](https://github.com/nshkrdotcom/json_remedy) | 32 | Tier 2 | A practical, multi-layered JSON repair library for Elixir that intelligently fixes malformed JSON strings commonly produced by LLMs, legacy systems, and data pipelines. |
 | [nshkrdotcom/rag_ex](https://github.com/nshkrdotcom/rag_ex) | 13 | Experimental | Elixir RAG library with multi-LLM routing (Gemini, Claude, OpenAI, Ollama), GraphRAG, knowledge graphs, modular retrievers/rerankers, composable pipelines, pgvector integration, advanced chunking, and tool-using agents. Fork of bitcrowd/rag. |
-| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 10 | Tier 2 | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates and supervises languages like Python and Javascript from Elixir. |
-| [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 | Tier 2 | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe modules with introspected typespecs and docs. Deterministic git-friendly output, strict CI mode, streaming, and custom helpers. Runtime via Snakepit. |
+| [nshkrdotcom/snakepit](https://github.com/nshkrdotcom/snakepit) | 10 | Tier 2 | Elixir runtime for calling external code in persistent local or remote processes. Snakepit controls dispatch, reports whether each call was rejected, completed or left uncertain, and supports recovery after controller loss. |
+| [nshkrdotcom/snakebridge](https://github.com/nshkrdotcom/snakebridge) | 9 | Tier 2 | Generate Elixir bindings for Python and Rust libraries. Choose which functions to expose in a manifest, then call them through Snakepit. SnakeBridge handles value conversion, foreign exceptions and object lifetimes. |
 | [nshkrdotcom/gepa_ex](https://github.com/nshkrdotcom/gepa_ex) | 6 | Experimental | Elixir implementation of GEPA: LLM-driven evolutionary optimization using Pareto-efficient search for text-based systems. Features OpenAI/Gemini integration, BEAM concurrency, OTP supervision, 218 tests with 75% coverage. |
 | [North-Shore-AI/tinkex_cookbook](https://github.com/North-Shore-AI/tinkex_cookbook) | 3 | Experimental | Elixir port of tinker-cookbook: training and evaluation recipes for the Tinker ML platform. |
 | [nshkrdotcom/command](https://github.com/nshkrdotcom/command) | 3 | Experimental | Core Elixir library for AI agent orchestration - unified workbench for running, tracking, and orchestrating multi-provider LLM agents with sessions, workflows, RAG indexes, tool approvals, and cost tracking |
