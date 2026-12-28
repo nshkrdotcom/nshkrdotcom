@@ -76,20 +76,55 @@ fi
 
 activity_line="${repo_count} public repos (\`nshkr-*\`) · ${tiered_count} tiered libraries (★ ${total_stars}) · latest push: ${latest_cell}"
 
-recent_rows=$(jq -r '
-    [.featured[].id] as $featured |
-    (.repos | sort_by([.pushed_at // "", .stargazers_count]) | reverse | .[:8])[] |
-    .id as $id |
-    (if $featured | index($id) then "Featured"
-     elif .tier then "Tier \(.tier)"
-     elif .category == "nshkr-research" then "Research"
-     elif .experimental then "Experimental"
-     else "Active" end) as $status |
-    ((.description // "") | gsub("[\r\n|]"; " ") | if length > 118 then .[0:115] + "..." else . end) as $desc |
-    "| [\(.name)](\(.html_url)) | `\(.display_language)` | \($status) | `\(.pushed_date)` | \($desc) |"
-' <<< "$portfolio")
+recent_activity=$(python3 - <(printf '%s' "$portfolio") <<'PY'
+import json
+import re
+import sys
 
-recent_activity=$(printf '| Repository | Stack | Status | Pushed | Summary |\n|---|---|---|---|---|\n%s' "$recent_rows")
+with open(sys.argv[1], encoding="utf-8") as fh:
+    data = json.load(fh)
+featured_ids = {f["id"] for f in data.get("featured", [])}
+repos = sorted(
+    data.get("repos", []),
+    key=lambda r: (r.get("pushed_at") or "", r.get("stargazers_count") or 0, r.get("id") or ""),
+    reverse=True,
+)[:8]
+
+def first_sentence(text: str, limit: int = 148) -> str:
+    clean = re.sub(r"[\r\n|]+", " ", (text or "")).strip()
+    clean = re.sub(r"\s+", " ", clean)
+    if not clean:
+        return ""
+    # Split on sentence-ending punctuation followed by whitespace and an uppercase word (avoids mix.exs, v0.2, etc.).
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z])", clean, maxsplit=1)
+    sent = parts[0].strip()
+    if len(sent) > limit:
+        cut = sent[: limit - 3].rsplit(" ", 1)[0].rstrip(" ,;:-")
+        sent = cut + "..."
+    return sent
+
+lines = []
+for r in repos:
+    rid = r["id"]
+    if rid in featured_ids:
+        status = "Featured"
+    elif r.get("tier") is not None:
+        status = f"Tier {r['tier']}"
+    elif r.get("category") == "nshkr-research":
+        status = "Research"
+    elif r.get("experimental"):
+        status = "Experimental"
+    else:
+        status = "Active"
+    summary = first_sentence(r.get("description") or "")
+    meta = f"`{r['display_language']}` · {status} · `{r['pushed_date']}`"
+    if summary:
+        lines.append(f"- **[{r['name']}]({r['html_url']})** ({meta}): {summary}")
+    else:
+        lines.append(f"- **[{r['name']}]({r['html_url']})** ({meta})")
+print("\n".join(lines))
+PY
+)
 
 frontier_rows=$(jq -r --slurpfile fcfg "$FRONTIERS_FILE" '
     .repos as $repos |

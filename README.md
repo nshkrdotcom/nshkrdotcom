@@ -16,16 +16,14 @@
 
 198 public repos (`nshkr-*`) · 37 tiered libraries (★ 692) · latest push: [sub](https://github.com/nshkrdotcom/sub) · `2026-12-27`
 
-| Repository | Stack | Status | Pushed | Summary |
-|---|---|---|---|---|
-| [sub](https://github.com/nshkrdotcom/sub) | `Elixir / Rust` | Experimental | `2026-12-27` | Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians. Binary stdin, stdout and stderr,... |
-| [snakebridge](https://github.com/nshkrdotcom/snakebridge) | `Elixir / Python` | Tier 2 | `2026-12-27` | Compile-time Elixir code generator for Python library bindings. Declare dependencies in mix.exs, generate type-safe... |
-| [snakepit](https://github.com/nshkrdotcom/snakepit) | `Elixir / Python` | Tier 2 | `2026-12-27` | High-performance, generalized process pooler and session manager for external language integrations. Orchestrates a... |
-| [gemini_ex](https://github.com/nshkrdotcom/gemini_ex) | `Elixir` | Tier 2 | `2026-12-26` | Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI |
-| [prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk) | `Elixir` | Tier 3 | `2026-12-26` | Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SD... |
-| [claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) | `Elixir` | Tier 2 | `2026-12-26` | An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing |
-| [inference](https://github.com/nshkrdotcom/inference) | `Elixir` | Tier 2 | `2026-12-26` | Reusable Elixir semantic inference contracts, adapters, trace metadata, and conformance tests for local CLI agents,... |
-| [agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager) | `Elixir` | Tier 2 | `2026-12-26` | Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversat... |
+- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-27`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-27`): Compile-time Elixir code generator for Python library bindings.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-27`): High-performance, generalized process pooler and session manager for external language integrations.
+- **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
+- **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
+- **[claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk)** (`Elixir` · Tier 2 · `2026-12-26`): An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing
+- **[inference](https://github.com/nshkrdotcom/inference)** (`Elixir` · Tier 2 · `2026-12-26`): Reusable Elixir semantic inference contracts, adapters, trace metadata, and conformance tests for local CLI agents, hosted model SDKs, and...
+- **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-26`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 
 ## Seven Frontiers
 
@@ -41,10 +39,8 @@
 
 ## Selected Private Systems Work
 
-| Build | Stack | Window | Summary |
-|---|---|---|---|
-| **Revisable-Future Real-Time Streaming Protocol** | `Elixir / C++ / WASM / TypeScript / WebAudio` | `Private · Jul-Aug 2026` | Custom interactive streaming protocol featuring long client-buffered futures, client-steered deterministic server re-rendering, sample-accurate timely candidate splicing, and atomic future invalidation and rebuffering over WebSocket/Opus to WebAudio AudioWorklet, with durable session recovery across server restarts. |
-| **AWS / Python Data Pipeline Evolution & Domain-Driven Elixir Prototype** | `Python / AWS / Elixir` | `Private · Oct 2025 - Jan 2026` | Evolved an existing large-scale AWS and Python data processing pipeline across Lambda, Step Functions migrations, EC2, and surrounding cloud services, while designing and spiking a domain-driven Elixir/OTP prototype to explore an alternative fault-tolerant execution model. |
+- **Revisable-Future Real-Time Streaming Protocol** (`Elixir / C++ / WASM / TypeScript / WebAudio` · `Private · Jul-Aug 2026`): Custom interactive streaming protocol featuring long client-buffered futures, client-steered deterministic server re-rendering, sample-accurate timely candidate splicing, and atomic future invalidation and rebuffering over WebSocket/Opus to WebAudio AudioWorklet, with durable session recovery across server restarts.
+- **AWS / Python Data Pipeline Evolution & Domain-Driven Elixir Prototype** (`Python / AWS / Elixir` · `Private · Oct 2025 - Jan 2026`): Evolved an existing large-scale AWS and Python data processing pipeline across Lambda, Step Functions migrations, EC2, and surrounding cloud services, while designing and spiking a domain-driven Elixir/OTP prototype to explore an alternative fault-tolerant execution model.
 
 ## Open Research
 

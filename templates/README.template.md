@@ -24,10 +24,8 @@
 
 ## Selected Private Systems Work
 
-| Build | Stack | Window | Summary |
-|---|---|---|---|
-| **Revisable-Future Real-Time Streaming Protocol** | `Elixir / C++ / WASM / TypeScript / WebAudio` | `Private · Jul-Aug 2026` | Custom interactive streaming protocol featuring long client-buffered futures, client-steered deterministic server re-rendering, sample-accurate timely candidate splicing, and atomic future invalidation and rebuffering over WebSocket/Opus to WebAudio AudioWorklet, with durable session recovery across server restarts. |
-| **AWS / Python Data Pipeline Evolution & Domain-Driven Elixir Prototype** | `Python / AWS / Elixir` | `Private · Oct 2025 - Jan 2026` | Evolved an existing large-scale AWS and Python data processing pipeline across Lambda, Step Functions migrations, EC2, and surrounding cloud services, while designing and spiking a domain-driven Elixir/OTP prototype to explore an alternative fault-tolerant execution model. |
+- **Revisable-Future Real-Time Streaming Protocol** (`Elixir / C++ / WASM / TypeScript / WebAudio` · `Private · Jul-Aug 2026`): Custom interactive streaming protocol featuring long client-buffered futures, client-steered deterministic server re-rendering, sample-accurate timely candidate splicing, and atomic future invalidation and rebuffering over WebSocket/Opus to WebAudio AudioWorklet, with durable session recovery across server restarts.
+- **AWS / Python Data Pipeline Evolution & Domain-Driven Elixir Prototype** (`Python / AWS / Elixir` · `Private · Oct 2025 - Jan 2026`): Evolved an existing large-scale AWS and Python data processing pipeline across Lambda, Step Functions migrations, EC2, and surrounding cloud services, while designing and spiking a domain-driven Elixir/OTP prototype to explore an alternative fault-tolerant execution model.
 
 ## Open Research
 
