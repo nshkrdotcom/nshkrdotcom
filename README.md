@@ -1,10 +1,12 @@
-<a href="https://nshkr.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nshkr-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/nshkr-banner-light.svg">
-    <img alt="NSHkr.com: North Shore Hacker &amp; Systems Lab" src="assets/nshkr-banner-light.svg" width="100%">
-  </picture>
-</a>
+<p>
+  <a href="https://nshkr.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/nshkr-banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/nshkr-banner-light.svg">
+      <img alt="NSHkr.com: North Shore Hacker &amp; Systems Lab" src="assets/nshkr-banner-light.svg" width="100%">
+    </picture>
+  </a>
+</p>
 
 **NSHkr** (`/ˈnɪʃ.kər/`, *"nish-ker"*) is an independent hacker and systems lab on Oahu, using hacker in the original builder sense across systems engineering, applied research, and product architecture. Working across Rust, C17, Lean 4, Python, and Elixir/OTP: shipping maintained libraries, publishing preregistered ML experiments (including clean nulls), delivering private systems work, and spiking boldly across domains.
 
