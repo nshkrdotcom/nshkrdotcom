@@ -14,11 +14,11 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakepit](https://github.com/nshkrdotcom/snakepit) · `2026-12-28`
+198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-28`
 
-- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Elixir runtime for calling external code in persistent local or remote processes.
 - **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Generate Elixir bindings for Python and Rust libraries.
 - **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-28`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Elixir runtime for calling external code in persistent local or remote processes.
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
 - **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
 - **[claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk)** (`Elixir` · Tier 2 · `2026-12-26`): An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing
