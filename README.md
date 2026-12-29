@@ -14,16 +14,16 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-28`
+198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-29`
 
-- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Generate Elixir bindings for Python and Rust libraries.
-- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-28`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
-- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-28`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-29`): Generate Elixir bindings for Python and Rust libraries.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-29`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-29`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-28`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
 - **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
 - **[claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk)** (`Elixir` · Tier 2 · `2026-12-26`): An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing
 - **[inference](https://github.com/nshkrdotcom/inference)** (`Elixir` · Tier 2 · `2026-12-26`): Reusable Elixir semantic inference contracts, adapters, trace metadata, and conformance tests for local CLI agents, hosted model SDKs, and...
-- **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-26`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 
 ## Seven Frontiers
 
