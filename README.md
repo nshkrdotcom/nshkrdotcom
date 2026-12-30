@@ -14,12 +14,12 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [sub](https://github.com/nshkrdotcom/sub) · `2026-12-30`
+198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-30`
 
-- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-30`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
-- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Elixir runtime for calling external code in persistent local or remote processes.
-- **[ASKA](https://github.com/nshkrdotcom/ASKA)** (`Shell` · Active · `2026-12-30`): Secure Computing in the AI age
 - **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Generate Elixir bindings for Python and Rust libraries.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-30`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[ASKA](https://github.com/nshkrdotcom/ASKA)** (`Shell` · Active · `2026-12-30`): Secure Computing in the AI age
 - **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-28`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
 - **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
