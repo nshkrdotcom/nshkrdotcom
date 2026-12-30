@@ -14,10 +14,10 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-30`
+198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakepit](https://github.com/nshkrdotcom/snakepit) · `2026-12-30`
 
-- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Generate Elixir bindings for Python and Rust libraries.
 - **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-30`): Generate Elixir bindings for Python and Rust libraries.
 - **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-30`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
 - **[ASKA](https://github.com/nshkrdotcom/ASKA)** (`Shell` · Active · `2026-12-30`): Secure Computing in the AI age
 - **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-28`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
