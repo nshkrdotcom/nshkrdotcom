@@ -55,8 +55,6 @@ Preregistered experiments with explicit controls, artifacts, and claim boundarie
 
 ## Project Tiers
 
-**Featured Hex release:** [weld](https://github.com/nshkrdotcom/weld) ([Hex](https://hex.pm/packages/weld)) - Build and publish Hex packages from Elixir monorepos.
-
 ### Tier 1: Recently maintained
 
 [hold_ledger](https://github.com/nshkrdotcom/hold_ledger) · [blitz](https://github.com/nshkrdotcom/blitz) · [cli_subprocess_core](https://github.com/nshkrdotcom/cli_subprocess_core) · [med_ex](https://github.com/nshkrdotcom/med_ex)
@@ -319,7 +317,7 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 | [nshkrdotcom/elixir_agent_debug](https://github.com/nshkrdotcom/elixir_agent_debug) | 1 |  | Evidence-first Elixir & OTP debugging layer for Claude Code CLI and Codex CLI. |
 | [nshkrdotcom/elixir_tracer](https://github.com/nshkrdotcom/elixir_tracer) | 1 | Experimental | Local-first observability for Elixir with New Relic API parity |
 | [nshkrdotcom/pristine](https://github.com/nshkrdotcom/pristine) | 1 | Tier 3 | Shared runtime substrate and build-time bridge for first-party OpenAPI-based Elixir SDKs, including request execution, Foundation runtime wiring, and OAuth2 helpers. |
-| [nshkrdotcom/weld](https://github.com/nshkrdotcom/weld) | 1 | Featured | Deterministic Hex package projection for Elixir monorepos: audit app identities, assemble selected Mix projects into one publishable package, and verify the generated artifact end to end. |
+| [nshkrdotcom/weld](https://github.com/nshkrdotcom/weld) | 1 | Experimental | Deterministic Hex package projection for Elixir monorepos: audit app identities, assemble selected Mix projects into one publishable package, and verify the generated artifact end to end. |
 | [nshkrdotcom/alkahest](https://github.com/nshkrdotcom/alkahest) | 0 | Experimental | Reusable Temporal facade, typed workflow-control contracts, Elixir client, and official-SDK gateway/worker substrate for durable distributed agentic systems. |
 | [nshkrdotcom/beamcompass](https://github.com/nshkrdotcom/beamcompass) | 0 |  | Elixir/OTP behavioral architecture navigator with source-grounded analysis, architecture projections, and self-contained HTML reports. |
 | [nshkrdotcom/coolify_ex](https://github.com/nshkrdotcom/coolify_ex) | 0 | Experimental | Generic Elixir tooling for triggering, monitoring, and verifying Coolify deployments from a workstation or remote server, with support for top-level Mix apps and monorepos. |
