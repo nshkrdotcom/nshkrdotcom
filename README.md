@@ -14,12 +14,12 @@
 
 ## Recent Activity
 
-199 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [vasweft](https://github.com/nshkrdotcom/vasweft) · `2027-01-01`
+199 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [sub](https://github.com/nshkrdotcom/sub) · `2027-01-01`
 
-- **[vasweft](https://github.com/nshkrdotcom/vasweft)** (`Python` · Active · `2027-01-01`): Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD...
 - **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2027-01-01`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
 - **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2027-01-01`): Generate Elixir bindings for Python and Rust libraries.
 - **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2027-01-01`): Elixir runtime for calling external code in persistent local or remote processes.
+- **[vasweft](https://github.com/nshkrdotcom/vasweft)** (`Python` · Experimental · `2027-01-01`): Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD...
 - **[ASKA](https://github.com/nshkrdotcom/ASKA)** (`Shell` · Active · `2026-12-30`): Secure Computing in the AI age
 - **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-28`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
@@ -346,7 +346,7 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 
 | Repository | Stars | Status | Description |
 |---|---:|---|---|
-| [nshkrdotcom/vasweft](https://github.com/nshkrdotcom/vasweft) | 0 |  | Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD interoperability, native TCP peers and deterministic network simulation. Exploring reusable components for composable runtimes, without a BEAM interpreter. |
+| [nshkrdotcom/vasweft](https://github.com/nshkrdotcom/vasweft) | 0 | Experimental | Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD interoperability, native TCP peers and deterministic network simulation. Exploring reusable components for composable runtimes, without a BEAM interpreter. |
 
 <a id="category-nshkr-data"></a>
 
