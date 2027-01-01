@@ -14,22 +14,22 @@
 
 ## Recent Activity
 
-198 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [snakebridge](https://github.com/nshkrdotcom/snakebridge) · `2026-12-31`
+199 public repos (`nshkr-*`) · 38 tiered libraries (★ 692) · latest push: [vasweft](https://github.com/nshkrdotcom/vasweft) · `2027-01-01`
 
-- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2026-12-31`): Generate Elixir bindings for Python and Rust libraries.
-- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2026-12-31`): Elixir runtime for calling external code in persistent local or remote processes.
-- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2026-12-30`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[vasweft](https://github.com/nshkrdotcom/vasweft)** (`Python` · Active · `2027-01-01`): Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD...
+- **[sub](https://github.com/nshkrdotcom/sub)** (`Elixir / Rust` · Experimental · `2027-01-01`): Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians.
+- **[snakebridge](https://github.com/nshkrdotcom/snakebridge)** (`Elixir / Python` · Tier 2 · `2027-01-01`): Generate Elixir bindings for Python and Rust libraries.
+- **[snakepit](https://github.com/nshkrdotcom/snakepit)** (`Elixir / Python` · Tier 2 · `2027-01-01`): Elixir runtime for calling external code in persistent local or remote processes.
 - **[ASKA](https://github.com/nshkrdotcom/ASKA)** (`Shell` · Active · `2026-12-30`): Secure Computing in the AI age
 - **[agent_session_manager](https://github.com/nshkrdotcom/agent_session_manager)** (`Elixir` · Tier 2 · `2026-12-28`): Agent Session Manager - A comprehensive Elixir library for managing AI agent sessions, state persistence, conversation context, and multi-agent...
 - **[gemini_ex](https://github.com/nshkrdotcom/gemini_ex)** (`Elixir` · Tier 2 · `2026-12-26`): Elixir Interface / Adapter for Google Gemini LLM, for both AI Studio and Vertex AI
 - **[prompt_runner_sdk](https://github.com/nshkrdotcom/prompt_runner_sdk)** (`Elixir` · Tier 3 · `2026-12-26`): Prompt Runner SDK - Elixir toolkit for orchestrating multi-step prompt executions with Claude Code SDK and Codex SDK.
-- **[claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk)** (`Elixir` · Tier 2 · `2026-12-26`): An Elixir SDK for Claude Code - provides programmatic access to Claude Code CLI with streaming message processing
 
 ## Seven Frontiers
 
 | Frontier | Stack | Repos | Highlights |
 |---|---|---:|---|
-| **OS Custody & Polyglot Runtimes** | `Elixir / Rust / Python` | 13 | [sub](https://github.com/nshkrdotcom/sub) · [snakepit](https://github.com/nshkrdotcom/snakepit) · [snakebridge](https://github.com/nshkrdotcom/snakebridge) · [execution_plane](https://github.com/nshkrdotcom/execution_plane) |
+| **OS Custody & Polyglot Runtimes** | `Elixir / Rust / Python` | 14 | [sub](https://github.com/nshkrdotcom/sub) · [snakepit](https://github.com/nshkrdotcom/snakepit) · [snakebridge](https://github.com/nshkrdotcom/snakebridge) · [execution_plane](https://github.com/nshkrdotcom/execution_plane) |
 | **AI Agent SDKs & Orchestration** | `Elixir` | 42 | [claude_agent_sdk](https://github.com/nshkrdotcom/claude_agent_sdk) · [codex_sdk](https://github.com/nshkrdotcom/codex_sdk) · [gemini_ex](https://github.com/nshkrdotcom/gemini_ex) · [trinity_coordinator](https://github.com/nshkrdotcom/trinity_coordinator) |
 | **Mechanistic Interpretability & AI Safety** | `Python / PyTorch / Elixir` | 18 | [cgl](https://github.com/nshkrdotcom/cgl) · [gct](https://github.com/nshkrdotcom/gct) · [mwb](https://github.com/nshkrdotcom/mwb) · [tinkex](https://github.com/North-Shore-AI/tinkex) |
 | **Formal Verification & Static Analysis** | `Elixir / Lean 4 / Phoenix` | 16 | [hold_ledger](https://github.com/nshkrdotcom/hold_ledger) · [beam_audit](https://github.com/nshkrdotcom/beam_audit) · [tax](https://github.com/nshkrdotcom/tax) · [elixir_scope](https://github.com/nshkrdotcom/elixir_scope) |
@@ -90,6 +90,7 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 | [Observability](#category-nshkr-observability) | 4 |
 | [Developer Tools](#category-nshkr-devtools) | 20 |
 | [OTP](#category-nshkr-otp) | 6 |
+| [Distributed Systems](#category-nshkr-distributed) | 1 |
 | [Data](#category-nshkr-data) | 5 |
 | [Crucible Stack](#category-nshkr-crucible) | 36 |
 | [Ingot Stack](#category-nshkr-ingot) | 4 |
@@ -104,7 +105,7 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 | [Tools](#category-nshkr-tools) | 1 |
 
 <details>
-<summary>Browse all 198 repositories by category</summary>
+<summary>Browse all 199 repositories by category</summary>
 
 <a id="repositories-by-category"></a>
 
@@ -338,6 +339,14 @@ See the architecture diagrams and boundary maps at [nshkr.com/ecosystem](https:/
 | [nshkrdotcom/arsenal](https://github.com/nshkrdotcom/arsenal) | 3 | Experimental | Metaprogramming framework for automatic REST API generation from OTP operations |
 | [nshkrdotcom/arsenal_plug](https://github.com/nshkrdotcom/arsenal_plug) | 3 | Experimental | Phoenix/Plug adapter for Apex Arsenal framework |
 | [nshkrdotcom/sub](https://github.com/nshkrdotcom/sub) | 0 | Experimental | Elixir/OTP library for Linux and Windows subprocesses with Rust process guardians. Binary stdin, stdout and stderr, interactive terminals, backpressure and process-tree cancellation. Processes terminate with the BEAM by default; opt into recovery to reconnect to the same surviving process and replay retained output after a VM restart. |
+
+<a id="category-nshkr-distributed"></a>
+
+### Distributed Systems
+
+| Repository | Stars | Status | Description |
+|---|---:|---|---|
+| [nshkrdotcom/vasweft](https://github.com/nshkrdotcom/vasweft) | 0 |  | Experimental distributed-systems infrastructure in Blood: a native Erlang/Elixir hidden node, bounded concurrent sessions, ETF/EPMD interoperability, native TCP peers and deterministic network simulation. Exploring reusable components for composable runtimes, without a BEAM interpreter. |
 
 <a id="category-nshkr-data"></a>
 
